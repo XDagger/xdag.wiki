@@ -1,4 +1,3 @@
-# For windows 
 
 ### 1. Go to the download section of the official site [xdag.io](http://xdag.io)
 
