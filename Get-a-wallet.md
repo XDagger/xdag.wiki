@@ -1,46 +1,55 @@
-
-# XDAG Wallets how-to for Windows
+# XDAG Wallets how-to
 
 <details><summary>2018/4/11 Updated</summary>
 2018/4/5 Published<br>
 </details><br>
 
 Quick links:
-1. [GUI](#gui)
-2. [CLI](#cli)
+1. Windows
+	1. [GUI](#gui)
+	2. [CLI](#cli)
+2. [MacOS](#macos)
+3. [Linux](#linux)
 
 <a href="gui"></a>
 ## GUI
 
-### 1. Go to the download section on the official site [xdag.io](http://xdag.io/index.html#wallet)
+### 1. Download the appropriate zip archive
 
-![Wallet Downloads](https://i.imgur.com/BEPQcbL.png)
+64bit (x64) Windows Console and GUI executables or
+32bit (x86) Windows Console and GUI executables.
 
-### 2. Download the zip archive of your choice:
+Type | Link
+|------------|--------------
+64bit | https://github.com/XDagger/xdag/files/1835207/XDag.x64.zip
+32bit | https://github.com/XDagger/xdag/files/1835208/XDag.x86.zip
 
-**64 bit wallet** for 64 bit Windows Console and GUI executables (x64)
+Download the **Source** if you want to build the software using MS Visual Studio.
 
-**32 bit wallet** for 32 bit Windows Console and GUI executables (x86)
+Type | Link
+|------------|--------------
+zip | https://github.com/XDagger/xdag/archive/0.2.1.zip
+tar.gz | https://github.com/XDagger/xdag/archive/0.2.1.tar.gz
 
-**Source** if you want to build the software from source using MS Visual Studio.
+You can also find the latest releases [here.](https://github.com/XDagger/xdag/releases)
 
-### 3. Unpack the archive in any folder of your choice on your PC.
+### 2. Unpack the archive in any folder of your choice on your PC
 
-### 4. Run xdagwallet.exe for GUI version. If you wish to use CLI version, please scroll down to [CLI version](#cli)  
+### 3. Run xdagwallet.exe for GUI version. If you wish to use CLI version, please scroll down to [CLI version](#cli)  
 
 ![Xdagwallet Executable](https://i.imgur.com/ucaWYNm.png)
 
-###  5. Paste the address of your favorite pool in the corresponding box (Pool: poolip:port)and then click the **Connect** button.
+###  4. Paste the address of your favorite pool in the corresponding box (Pool: poolip:port) and then click the **Connect** button
 
 ![Pool input](https://i.imgur.com/t6bOVZ8.png)
 
-### 6. Set a password   
+### 5. Set a password   
 After clicking the **Connect** button, the wallet will ask you to set up a password, and a confirmation of it. You can let the password be blank at your own risk. Save this password in a secure location. If you lose the password, you will not be able to access your funds.  
 
 ![Password1](https://i.imgur.com/jJrZxhl.png)
 ![Password2](https://i.imgur.com/OF2x0Of.png)
 
-### 7. Set random key  
+### 6. Set random key  
 After you have setup your password, you will be asked to enter a random character sequence. It is recommended to choose a truly random or pseudo-random sequence.
 
 ![RandomKey](https://i.imgur.com/LzpN7NC.png)
@@ -51,7 +60,7 @@ The entered characters will be used to generate random keys. After that, the pro
 
 During this process, the wallet may not respond during a short time. Depending on the technical specification of your computer, it can take several minutes.  
 
-### 8. Done
+### 7. Done
 Now your wallet is running. You can see your address showed in the corresponding box (Account:). 
 
 ![Finished](https://i.imgur.com/Sl4nWvl.png)
@@ -59,21 +68,28 @@ Now your wallet is running. You can see your address showed in the corresponding
 <a name="cli"></a>
 ## CLI
 
-### 1. Go to the download section on the official site [xdag.io](http://xdag.io/index.html#wallet)
+### 1. Download the appropriate zip archive
 
-![Wallet Downloads](https://i.imgur.com/BEPQcbL.png)
+64bit (x64) Windows Console and GUI executables or 
+32bit (x86) Windows Console and GUI executables.
 
-### 2. Download the zip archive of your choice:
+Type | Link
+|------------|--------------
+64bit | https://github.com/XDagger/xdag/files/1835207/XDag.x64.zip
+32bit | https://github.com/XDagger/xdag/files/1835208/XDag.x86.zip
 
-**64 bit wallet** for 64 bit Windows Console and GUI executables (x64)
+Download the **Source** if you want to build the software using MS Visual Studio.
 
-**32 bit wallet** for 32 bit Windows Console and GUI executables (x86)
+Type | Link
+|------------|--------------
+zip | https://github.com/XDagger/xdag/archive/0.2.1.zip
+tar.gz | https://github.com/XDagger/xdag/archive/0.2.1.tar.gz
 
-**Source** if you want to build the software from source using MS Visual Studio.
+You can also find the latest releases [here.](https://github.com/XDagger/xdag/releases)
 
-### 3. Unpack the archive in any folder of your choice on your PC.
+### 2. Unpack the archive in any folder of your choice on your PC
 
-### 4. Create a bat file for ease of use
+### 3. Create a bat file for ease of use
 
 Copy and paste the following in a Notepad document. Feel free to use your favorite pool address instead of the one we provide here.
 ```bat
@@ -84,16 +100,16 @@ Save this document as run.bat in the same folder as the wallet files you extract
 
 ![Create bat file](https://i.imgur.com/VBjtebt.png)
 
-### 5. Run the CLI by double clicking the bat file
+### 4. Run the CLI by double clicking the bat file
 
-### 6. Create a password
+### 5. Create a password
 After running the bat file, the wallet will ask you to set up a password, and a confirmation of it. You can let the password be blank at your own risk. Save this password in a secure location. If you lose the password, you will not be able to access your funds.  
 
 Type in your password. Please note that it will not show up for security reasons.
 ![CLIPassword1](https://i.imgur.com/EzHQ4d9.png)
 ![CLIPassword2](https://i.imgur.com/VFlK4NT.png)
 
-### 7. Set random key  
+### 6. Set random key  
 After you have setup your password, you will be asked to enter a random character sequence. It is recommended to choose a truly random or pseudo-random sequence.
 
 ![CLIRandomKey](https://i.imgur.com/BDWHQSL.png)
@@ -106,12 +122,12 @@ During this process, the wallet will show the text *Generating host keys...*. De
 
 ![CLIGeneratingHostKey](https://i.imgur.com/7JsUtoN.png)
 
-### 8. Done
+### 7. Done
 Once the generation of host keys has finished, you will see the following output: 
 
 ![CLIFinished](https://i.imgur.com/OeU1ZaS.png)
 
-### 9. Help
+### 8. Help
 
 Use the help command to access the help documentation in the CLI. It is copied here for your convenience:
 
@@ -133,5 +149,107 @@ Commands:
   stats       - print statistics for loaded and all known blocks
   terminate   - terminate both daemon and this program
   xfer S A    - transfer S our XDAG to the address A
-xdag>
 ```
+
+<a href="macos"></a>
+## MacOS
+
+### 1. Install
+
+Download binary file from [release page](https://github.com/XDagger/xdag/releases).  
+Unzip the zip file to what folder you want.
+
+### 2. Run
+
+For example: the miner with 2 CPU mining threads, in daemon mode, connected to the pool put.xdag.server.here:13654
+
+		$ ./xdag -m 2 -d put.xdag.server.here:13654
+		Enter random characters: [enter]
+		
+
+### 3. Already have an account
+Put your wallet.dat, dnet_key.dat and storage folder in this folder.
+Then run below command
+		
+		$./xdag -m 2 -d put.xdag.server.here:13654
+
+### 4. Run terminal connected to the daemon in the same folder
+
+		$ ./xdag -i
+		xdag> help
+		[see help]
+
+### 5. See if you are connected to the pool
+
+		xdag> state
+		[see state]
+
+### 6. See your balance
+
+		xdag> balance
+		[balance]
+
+### 7. See your address
+
+		xdag> account
+		[address]
+
+### 8. Transfer funds to another address:
+
+		xdag> xfer [amount] [address]
+
+<a href="linux"></a>
+## Linux
+
+### 1. Install dependencies
+
+		$ sudo dnf install git gcc openssl-devel
+		or
+		$ sudo apt-get install git gcc libssl-dev
+
+### 2. Clone from the git repository
+
+        $ git clone https://github.com/XDagger/xdag
+
+### 3. Make
+
+        $ cd xdag/client
+        $ make
+
+### 4. Run
+For example: the miner with 2 CPU mining threads, in daemon mode, connected to the pool put.xdag.server.here:13654
+
+        $ ./xdag -m 2 -d put.xdag.server.here:13654
+        Enter random characters: [enter]
+        
+
+### 5. Already have an account
+
+		Put your wallet.dat, dnet_key.dat and storage folder in this folder.
+		Then run below command
+		$./xdag -m 2 -d put.xdag.server.here:13654
+
+### 6. Run terminal connected to the daemon in the same folder
+
+        $ ./xdag -i
+        xdag> help
+        [see help]
+
+### 7. See if you are connected to the pool
+
+        xdag> state
+        [see state]
+
+### 8. See your balance
+
+        xdag> balance
+        [balance]
+
+### 9. See your address
+
+        xdag> account
+        [address]
+
+### 10. Transfer funds to another address
+
+        xdag> xfer [amount] [address]
