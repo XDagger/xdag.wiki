@@ -10,7 +10,7 @@ Users signed in with GitHub can edit and add pages using the [browser](https://h
 
 MIT License
 
-Copyright (c) 2018 xdag contributors
+Copyright (c) 2018 xdag contributors  
 Copyright (c) 2017 - 2018 Daniel Cheatoshin
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
