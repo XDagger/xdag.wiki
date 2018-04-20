@@ -16,6 +16,7 @@ The curl options below might return a response where the node complains about th
 The examples also do not include the URL/IP & port combination which must be the last argument given to curl e.x. 127.0.0.1:7677
 
 ## JSON-RPC methods
+* [xdag_version](#xdag_version) 
 * [xdag_get_account](#xdag_get_account)  
 * [xdag_get_balance](#xdag_get_balance)  
 * [xdag_state](#xdag_state)  
@@ -24,6 +25,32 @@ The examples also do not include the URL/IP & port combination which must be the
  
 
 ## JSON RPC API Reference
+
+### xdag_version  
+
+Return the xdag node version.
+
+#### Parameter
+NA
+
+#### Returns
+`[{"version":VERSION}]`
+
+#### Example
+```
+// Request
+curl -X POST --data '{"method":"xdag_version", "params":[], "id":1}'
+
+// Result
+{
+	"result" : [
+		{
+			"version" : "0.2.1"
+		}],
+	"error" : null, 
+	"id" : 1
+}
+```
 
 ### xdag_get_account  
 
