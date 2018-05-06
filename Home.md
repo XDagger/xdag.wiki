@@ -32,5 +32,5 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ## Wiki Maintainers
-
+[Frozen](https://github.com/xrdavies) ( XDAG: +L5dzSh1QZv1We3wi8Of31M8eHwQJq4K )  
 [mathsw](https://github.com/mathsw) (XDAG: uEcc0yN0sxqwCDgxr6g6Tm4n+xzgiALT)
