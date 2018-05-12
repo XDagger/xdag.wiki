@@ -2,23 +2,23 @@
 
 
 | 1 | IP | Owner | Purpose | Frontend/stats |
-|:-:|:-:|:-:|:-:|:-|
-| 2 | 24.234.35.55:31333 | True | Explorer | - |
-| 3 | 45.76.37.252:13654 | Gribbly | Pool | https://eu.xdag.signal2noi.se |
-| 4 | 61.164.253.178:13655 | Carfield | Pool | - |
-| 5 | 95.216.36.234:16775 | Filipo | Pool | http://xdagpool.org <br> https://www.xdagpool.org/netconn.txt |
-| 6 | 109.196.45.218:3355 | AnotherYou | Pool | http://corpopool.com/ |
-| 7 | 136.243.55.153:16775 | kbs1 | Block explorer | http://explorer.xdag.io |
-| 8 | 136.243.55.153:17775 | kbs1 | Pool | http://xdagpool.com |
-| 9 | 139.99.120.77:13655 | Edward | Pool | http://139.99.120.77/stats.txt |
-| 10 | 139.99.124.23:13655 | Laywon | Pool | http://139.99.124.23/stats.txt |
-| 11 | 139.99.124.100:13655| Edward | Block explorer | http://xdagscan.com/ |
-| 12 | 142.44.143.234:888 | RamsesIII | Pool | http://xdag.pool.ga/ |
-| 13 | 148.251.189.108:13655 | Laywon | Pool | http://148.251.189.108/stats.txt |
-| 14 | 148.251.139.197:16800 | HacktionMan <br> asdSd1n23ffd | Pool | https://xdag.poolaroid.com/ |
-| 15 | 172.105.216.53:3356 | Khaak | Pool | - |
-| 16 | 175.155.35.5:19999 | ncgege | Pool | http://xdag.xdpool.com/stats.txt |
-| 17 | 183.236.166.17:13655 | Water Bro | Pool | http://183.236.166.17:5000/stats.txt |
+|:-:|:-|:-:|:-:|:-|
+|2|109.196.45.218:3355|AnotherYou|Pool |http://corpopool.com/|
+|3|136.243.55.153:16775|Kbs1|Block explorer|http://explorer.xdag.io|
+|4|136.243.55.153:17775|Kbs1|Pool|http://xdagpool.com|
+|5|139.99.120.77:13655|Edward|Pool|http://139.99.120.77/stats.txt|
+|6|139.99.124.100:13655 |Edward|Block explorer|http://xdagscan.com/|
+|7|139.99.124.23:13655|Laywon|Pool|http://139.99.124.23/stats.txt|
+|8|142.44.143.234:888|RamsesIII|Pool|http://xdag.pool.ga/|
+|9|148.251.139.197:16800|HacktionMan <br> asdSd1n23ffd||https://xdag.poolaroid.com/|
+|10|148.251.189.108:13655|Laywon|Pool|http://148.251.189.108/stats.txt|
+|11|172.105.216.53:3356|Khaak|Pool|-|
+|12|175.155.35.5:19999|ncgege|Pool|http://xdag.xdpool.com/stats.txt|
+|13|183.236.166.17:13655|Water Bro|Pool|http://183.236.166.17:5000/stats.txt|
+|14|24.234.35.55:31333|TRUE|Explorer|-|
+|15|45.76.37.252:13654|Gribbly |Pool|https://eu.xdag.signal2noi.se/|
+|16|61.164.253.178:13655|Carfield|Pool|-|
+|17|95.216.36.234:16775|Filipo|Pool|http://xdagpool.org|
 
 
 ## How to apply for white-list  
