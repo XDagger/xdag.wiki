@@ -19,7 +19,9 @@
 |15|45.76.37.252:13654|Gribbly |Pool|https://eu.xdag.signal2noi.se/|
 |16|61.164.253.178:13655|Carfield|Pool|-|
 |17|95.216.36.234:16775|Filipo|Pool|http://xdagpool.org|
-
+|18|172.94.63.18:9797|Lukas|Pool|http://pool.xdagger.ml|
+|19|14.152.83.121:13655|Water Bro|Pool|http://139.99.120.77/stats.txt|
+|20|104.40.243.113:31337|Zykakus|Pool|https://xdagger.yourspool.com/|
 
 ## How to apply for white-list  
 Only use pools listed in the whitelist. Even though it’s very restraining in its current state, using only approved pools is vital for the health of the network. For now, every submission regarding whitelist addition will be audited. This will continue until the network is fully stable. The following requirements have to be fulfilled in order to apply for a pool:
