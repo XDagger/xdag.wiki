@@ -58,4 +58,18 @@ In your email request, please include this list and fill out everything.
    1. **Pool frontedn link (optional):**
 1. **Pool Owner:**
 
+
+### Tips:  
+1. Please use UTC time and sync time on pool server with nearest source from http://www.pool.ntp.org/  
+   `ntpupdate -s servername`  
+1. Please use `cat /proc/cpuinfo` to get CPU info.  
+1. Please use `cat /proc/meminfo` to get RAM info.  
+1. Please use `ulimit -n` to get max open file info.  
+1. Please use `cat /etc/timezone` get to timezone info.  
+1. `stats` is xdag command, export this information at least once per minute.  
+1. `net conn` is xdag command, export this information at least once per minute.  
+
+
+  
+---
 Maintainer:  [Frozen](https://github.com/xrdavies)
