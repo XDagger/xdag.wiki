@@ -24,7 +24,7 @@
 |20|104.40.243.113:31337|Zykakus|Pool|https://xdagger.yourspool.com/|
 |21|52.69.99.30:13655|Rui Xie|Pool|http://52.69.99.30/index.html|
 |22|124.161.87.210:13655|ncgege|Pool|http://124.161.87.210/api/stats|
-
+|23|149.28.131.30:16775|Alex|Pool|http://xdag.coolmine.top/|
 
 ## How to apply for white-list  
 Only use pools listed in the whitelist. Even though it’s very restraining in its current state, using only approved pools is vital for the health of the network. For now, every submission regarding whitelist addition will be audited. This will continue until the network is fully stable. The following requirements have to be fulfilled in order to apply for a pool:
