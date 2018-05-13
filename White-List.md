@@ -4,10 +4,10 @@
 | 1 | IP | Owner | Purpose | Frontend/stats |
 |:-:|:-|:-:|:-:|:-|
 |2|109.196.45.218:3355|AnotherYou|Pool |http://corpopool.com/|
-|3|136.243.55.153:16775|Kbs1|Block explorer|http://explorer.xdag.io|
+|3|136.243.55.153:16775|Kbs1|Explorer|http://explorer.xdag.io|
 |4|136.243.55.153:17775|Kbs1|Pool|http://xdagpool.com|
 |5|139.99.120.77:13655|Edward|Pool|http://139.99.120.77/stats.txt|
-|6|139.99.124.100:13655 |Edward|Block explorer|http://xdagscan.com/|
+|6|139.99.124.100:13655 |Edward|Explorer|http://xdagscan.com/|
 |7|139.99.124.23:13655|Laywon|Pool|http://139.99.124.23/stats.txt|
 |8|142.44.143.234:888|RamsesIII|Pool|http://xdag.pool.ga/|
 |9|148.251.139.197:16800|HacktionMan <br> asdSd1n23ffd||https://xdag.poolaroid.com/|
