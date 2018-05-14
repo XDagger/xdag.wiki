@@ -25,6 +25,7 @@
 |21|52.69.99.30:13655|Frozen|Pool|http://xdag.us/index.html|
 |22|124.161.87.210:13655|ncgege|Pool|http://124.161.87.210/api/stats|
 |23|149.28.131.30:16775|Alex|Pool|http://xdag.coolmine.top/|
+|24|52.83.132.76:13655|Wiki|Pool|http://52.83.132.76:8889/stats.txt|
 
 ## How to apply for white-list  
 Only use pools listed in the whitelist. Even though it’s very restraining in its current state, using only approved pools is vital for the health of the network. For now, every submission regarding whitelist addition will be audited. This will continue until the network is fully stable. The following requirements have to be fulfilled in order to apply for a pool:
