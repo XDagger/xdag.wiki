@@ -22,7 +22,7 @@
 |18|172.94.63.18:9797|Lukas|Pool|http://pool.xdagger.ml|
 |19|14.152.83.121:13655|Water Bro|Pool|http://139.99.120.77/stats.txt|
 |20|104.40.243.113:31337|Zykakus|Pool|https://xdagger.yourspool.com/|
-|21|52.69.99.30:13655|Rui Xie|Pool|http://52.69.99.30/index.html|
+|21|52.69.99.30:13655|Frozen|Pool|http://xdag.us/index.html|
 |22|124.161.87.210:13655|ncgege|Pool|http://124.161.87.210/api/stats|
 |23|149.28.131.30:16775|Alex|Pool|http://xdag.coolmine.top/|
 
