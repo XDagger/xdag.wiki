@@ -28,8 +28,13 @@
 |24|52.83.132.76:13655|Wiki|Pool|http://52.83.132.76:8889/stats.txt|
 |25|47.91.197.90:13654|James-Lu|Pool|http://xdagpool.bithigh.fund|
 |26|52.83.192.224:13655|Laocui|Pool|http://52.83.192.224:888/stats.txt|4096:1:1:1:250:1|
-
-
+|27|47.104.147.94:13655|Cbeat|Pool|http://47.104.147.94/stats.txt|4096:1:1:1:250:1|
+|28|139.99.124.135:13654|Machao|Pool|http://www.xdagvip.com/|4096:1:1:1:250:1|
+|29|52.80.150.210:13655|Duyu123|Pool|http://52.80.150.210:7777/stats.txt|4096:1:1:1:200:1|
+|30|45.77.175.144:13654|Gribbly|Pool|http://asia.xdag.signal2noi.se|
+|31|195.201.168.17:16775|Kbs1|Explorer|https://explorer.xdag.io/|
+|32|195.201.168.17:17775|Kbs1|Pool|https://xdagpool.com/|
+|33|47.100.202.206:56600|Hellotony|Pool|http://47.100.202.206:56600/|30000:1:1:1:5000:1|
 
 ## How to apply for white-list  
 Only use pools listed in the whitelist. Even though it’s very restraining in its current state, using only approved pools is vital for the health of the network. For now, every submission regarding whitelist addition will be audited. This will continue until the network is fully stable. The following requirements have to be fulfilled in order to apply for a pool:
