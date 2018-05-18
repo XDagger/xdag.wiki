@@ -1,8 +1,8 @@
 ## White-list for all pools accept by community.  
 
 
-| 1 | IP | Owner | Purpose | Frontend/stats |
-|:-:|:-|:-:|:-:|:-|
+| 1 | IP | Owner | Purpose | Frontend/stats | Pool CFG |
+|:-:|:-|:-:|:-:|:-| :-|
 |2|109.196.45.218:3355|AnotherYou|Pool |http://corpopool.com/|
 |3|136.243.55.153:16775|Kbs1|Explorer|http://explorer.xdag.io|
 |4|136.243.55.153:17775|Kbs1|Pool|http://xdagpool.com|
