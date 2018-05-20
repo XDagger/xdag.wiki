@@ -12,7 +12,7 @@
 |8|142.44.143.234:888|RamsesIII|Pool|http://xdag.pool.ga/|
 |9|148.251.139.197:16800|HacktionMan <br> asdSd1n23ffd|Pool|https://xdag.poolaroid.com/|
 |10|148.251.189.108:13655|Laywon|Pool|http://148.251.189.108/stats.txt|
-|11|172.105.216.53:3356|Khaak|Pool|-|
+|11|172.105.216.53:3356|Khaak|Pool|http://172.105.216.53/|4096:1.00:6.00:8.00:1024:2.00|
 |12|175.155.35.5:19999|ncgege|Pool|http://xdag.xdpool.com/stats.txt|
 |13|183.236.166.17:13655|Water Bro|Pool|http://183.236.166.17:5000/stats.txt|
 |14|24.234.35.55:31333|TRUE|Explorer|-|
