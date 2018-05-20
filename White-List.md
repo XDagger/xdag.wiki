@@ -21,7 +21,7 @@
 |17|95.216.36.234:16775|Filipo|Pool|http://xdagpool.org|
 |18|172.94.63.18:9797|Lukas|Pool|http://pool.xdagger.ml|
 |19|14.152.83.121:13655|Water Bro|Pool|http://139.99.120.77/stats.txt|
-|20|104.40.243.113:31337|Zykakus|Pool|https://xdagger.yourspool.com/|
+|20|104.40.243.113:31337|Zyzakus|Pool|https://xdagger.yourspool.com/|9999:1:0:98:9999:1|
 |21|52.69.99.30:13655|Frozen|Pool|http://xdag.us/index.html|
 |22|124.161.87.210:13655|ncgege|Pool|http://stats2.xdpool.com/stats/stats.txt|
 |23|149.28.131.30:16775|Alex|Pool|http://xdag.coolmine.top/|
@@ -34,7 +34,7 @@
 |30|45.77.175.144:13654|Gribbly|Pool|http://asia.xdag.signal2noi.se|
 |31|195.201.168.17:16775|Kbs1|Explorer|https://explorer.xdag.io/|
 |32|195.201.168.17:17775|Kbs1|Pool|https://xdagpool.com/|
-|33|47.100.202.206:56600|Hellotony|Pool|http://47.100.202.206:56600/|30000:1:1:1:5000:1|
+|33|47.100.202.206:56600|Hellotony|Pool|http://47.100.202.206/|30000:1:1:1:5000:1|
 |34|78.46.82.220:16775|Maximous|Pool|https://xdagmining.com/|20000:1:0:0:4096:1|
 
 
