@@ -35,6 +35,8 @@
 |31|195.201.168.17:16775|Kbs1|Explorer|https://explorer.xdag.io/|
 |32|195.201.168.17:17775|Kbs1|Pool|https://xdagpool.com/|
 |33|47.100.202.206:56600|Hellotony|Pool|http://47.100.202.206:56600/|30000:1:1:1:5000:1|
+|34|78.46.82.220:16775|Maximous|Pool|https://xdagmining.com/|20000:1:0:0:4096:1|
+
 
 ## How to apply for white-list  
 Only use pools listed in the whitelist. Even though it’s very restraining in its current state, using only approved pools is vital for the health of the network. For now, every submission regarding whitelist addition will be audited. This will continue until the network is fully stable. The following requirements have to be fulfilled in order to apply for a pool:
