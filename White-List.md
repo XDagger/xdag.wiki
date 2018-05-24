@@ -26,7 +26,7 @@
 |22|124.161.87.210:13655|ncgege|Pool|http://stats2.xdpool.com/stats/stats.txt|
 |23|149.28.131.30:16775|Alex|Pool|http://xdag.coolmine.top/|
 |24|52.83.132.76:13655|Wiki|Pool|http://52.83.132.76:8889/stats.txt|
-|25|47.91.197.90:13654|James-Lu|Pool|http://xdagpool.bithigh.fund|
+|25|47.91.197.90:13654|James-Lu|Pool|http://xdagcn.com|
 |26|52.83.192.224:13655|Laocui|Pool|http://52.83.192.224:888/stats.txt|4096:1:1:1:250:1|
 |27|47.104.147.94:13655|Cbeat|Pool|http://47.104.147.94/stats.txt|4096:1:1:1:250:1|
 |28|139.99.124.135:13654|Machao|Pool|http://www.xdagvip.com/|4096:1:1:1:250:1|
