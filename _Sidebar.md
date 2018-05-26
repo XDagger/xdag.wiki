@@ -9,9 +9,7 @@
 
 ## 简体中文
 * [首页](https://github.com/XDagger/xdag/wiki/zh_CN-Home)
-* [Dagger [XDAG] information](https://github.com/XDagger/xdag/wiki/Dagger-%5BXDAG%5D-information)
-* [Get a wallet](https://github.com/XDagger/xdag/wiki/Get-a-wallet)
-* [How To Contribute](https://github.com/XDagger/xdag/wiki/zh_CN-How-To-Contribute)
+* [XDAG介绍](https://github.com/XDagger/xdag/wiki/Dagger-%5BXDAG%5D-information)
+* [钱包教程](https://github.com/XDagger/xdag/wiki/Get-a-wallet)
 * [JSON RPC API](https://github.com/XDagger/xdag/wiki/JSON-RPC-API)
-* [Mineable Pool List](https://github.com/XDagger/xdag/wiki/zh_CN-Mineable-Pool-List)
-* [White List](https://github.com/XDagger/xdag/wiki/White-List)
+* [白名单列表 矿池/浏览器](https://github.com/XDagger/xdag/wiki/White-List)
