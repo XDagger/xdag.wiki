@@ -219,7 +219,7 @@ Then run below command
 ### 4. Run
 For example: the miner with 2 CPU mining threads, in daemon mode, connected to the pool put.xdag.server.here:13654
 
-        $ ./xdag -m 2 -d put.xdag.server.here:13654
+        $ ./xdag -m 2 -d pool.xdag.us:13654
         Enter random characters: [enter]
         
 
@@ -227,7 +227,7 @@ For example: the miner with 2 CPU mining threads, in daemon mode, connected to t
 
 		Put your wallet.dat, dnet_key.dat and storage folder in this folder.
 		Then run below command
-		$./xdag -m 2 -d put.xdag.server.here:13654
+		$./xdag -m 2 -d pool.xdag.us:13654
 
 ### 6. Run terminal connected to the daemon in the same folder
 
@@ -253,3 +253,7 @@ For example: the miner with 2 CPU mining threads, in daemon mode, connected to t
 ### 10. Transfer funds to another address
 
         xdag> xfer [amount] [address]
+
+### 11. Terminate xdag process
+
+        xdag> terminate
