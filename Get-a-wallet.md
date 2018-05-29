@@ -163,49 +163,53 @@ Unzip the zip file to what folder you want.
 
 For example: the miner with 2 CPU mining threads, in daemon mode, connected to the pool put.xdag.server.here:13654
 
-		$ ./xdag -m 2 -d put.xdag.server.here:13654
-		Enter random characters: [enter]
+	$ ./xdag -m 2 -d pool.xdag.us:13654
+	Enter random characters: [enter]
 		
 
 ### 3. Already have an account
 Put your wallet.dat, dnet_key.dat and storage folder in this folder.
 Then run below command
 		
-		$./xdag -m 2 -d put.xdag.server.here:13654
+	$./xdag -m 2 -d pool.xdag.us:13654
 
 ### 4. Run terminal connected to the daemon in the same folder
 
-		$ ./xdag -i
-		xdag> help
-		[see help]
+	$ ./xdag -i
+	xdag> help
+	[see help]
 
 ### 5. See if you are connected to the pool
 
-		xdag> state
-		[see state]
+	xdag> state
+	[see state]
 
 ### 6. See your balance
 
-		xdag> balance
-		[balance]
+	xdag> balance
+	[balance]
 
 ### 7. See your address
 
-		xdag> account
-		[address]
+	xdag> account
+	[address]
 
 ### 8. Transfer funds to another address:
 
-		xdag> xfer [amount] [address]
+	xdag> xfer [amount] [address]
+
+### 0. Terminate xdag process:
+
+	xdag> terminate
 
 <a href="linux"></a>
 ## Linux
 
 ### 1. Install dependencies
 
-		$ sudo dnf install git gcc openssl-devel
-		or
-		$ sudo apt-get install git gcc libssl-dev
+        $ sudo dnf install git gcc openssl-devel
+           or
+	$ sudo apt-get install git gcc libssl-dev
 
 ### 2. Clone from the git repository
 
