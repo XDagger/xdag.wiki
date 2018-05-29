@@ -1,6 +1,8 @@
 # XDAG Wallets how-to
 
-<details><summary>2018/4/11 Updated</summary>
+<details>
+<summary>2018/05/29 Updated</summary>
+2018/4/11 Updated<br>
 2018/4/5 Published<br>
 </details><br>
 
