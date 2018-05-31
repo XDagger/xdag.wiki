@@ -37,56 +37,85 @@
 |33|47.100.202.206:56600|Hellotony|Pool|http://47.100.202.206/|30000:1:1:1:5000:1|
 |34|78.46.82.220:16775|Maximous|Pool|https://xdagmining.com/|20000:1:0:0:4096:1|
 
+***
 
-## How to apply for white-list  
-Only use pools listed in the whitelist. Even though it’s very restraining in its current state, using only approved pools is vital for the health of the network. For now, every submission regarding whitelist addition will be audited. This will continue until the network is fully stable. The following requirements have to be fulfilled in order to apply for a pool:
+### POOL OWNERS' AGREEMENT
 
-* **No private pools**
-* **A public frontend would be appreciated. If you don’t want to add one, please provide at least:**
-* **Pool status must be exposed in real time (maximum interval time: one minute) by HTTP**
-* **Pool net conn must be exposed in real time (maximum interval time: one minute) by HTTP**
-* **Server time zone must be set to UTC time zone**
-* **Must use ntpdate to synchronize time**
-* **Must use root or unlimited user (max open files limit set to more then 4096) to start pool process**
-* **Do not try to change the hardcode of max miners**
-* **Server configuration with 8-core CPU, 32G RAM, SSD raid0/raid10 and above**
-* **1Gbit/s Internet Speed and above**
-* **The contact person of a pool must be added to the Discord poolowner group.**
+Due to the recent events the following recommendations and decisions have been made by the community and developer team.  
 
-Regarding whitelist additions, please send your requests to: **pool@xdag.io**. No other ways will be accepted for now.
+Only use pools listed in the whitelist. Even though it’s very restraining in its current state, using only approved pools is vital for the health of the network. For now, every submission regarding whitelist addition will be audited, and only one pool will be added to whitelist per week. This will continue until the network is fully stable. The following requirements have to be fulfilled in order to apply for a pool:  
+
+1. **No private pools**  
+1. **A public frontend would be appreciated. If you don’t want to add one, please provide at least:**  
+   1. **Pool `state` must be exposed in real time (maximum interval time: one minute) by HTTP.**  
+   1. **Pool `stats` must be exposed in real time (maximum interval time: one minute) by HTTP.**  
+   1. **Pool `net conn` must be exposed in real time (maximum interval time: one minute) by HTTP.**  
+1. **Server time zone must be set to UTC time zone.**  
+1. **Must use ntpdate to synchronize time.**  
+1. **Must use root or unlimited user (max open files limit set to more then 4096) to start pool process.**  
+1. **Do not try to change the hardcode of max miners.**  
+1. **Server configuration with 8-core CPU, 32G RAM, SSD raid0/raid10 and above.**  
+1. **1Gbit/s Internet Speed and above.**  
+1. **Do not block other pools to synchronize.**  
+1. **The contact person of a pool must be added to the Discord poolowner group.**  
+
+Regarding whitelist additions, please send your requests to: pool@xdag.io. No other ways will be accepted for now.
 
 In your email request, please include this list and fill out everything.
 
-1. **Pool IP:**
-1. **Pool Configuration:**
-1. **Pool config:**
-   1. **NTP config:**
-   1. **Timezone config:**
-1. **Pool hardware configuration:**
-   1. **CPU:**
-   1. **RAM:**
-   1. **Disk:**
-   1. **Internet bandwidth:**
-1. **Pool frontend:**
-   1. **Stats through HTTP:**
-   1. **Net conn through HTTP:**
-   1. **Pool frontedn link (optional):**
-1. **Pool Owner:**
+1. Pool IP:  
+1. Pool Configuration:  
+   1. Pool config:  
+   1. NTP config:  
+   1. Timezone config:  
+3. Pool hardware configuration:  
+   1. CPU:  
+   1. RAM:  
+   1. Disk:  
+   1. Internet bandwidth:  
+4. Pool frontend:  
+   1. `state` through HTTP:  
+   1. `stats` through HTTP:  
+   1. `net conn` through HTTP:  
+   1. Pool frontedn link (optional):  
+5. Pool Owner: (Discord username is better for communication.)  
 
+You will receive invitation to join Discord from pool@xdag.io.  
+
+***
 
 ### Tips:  
-1. Please use UTC time and sync time on pool server with nearest source from http://www.pool.ntp.org/  
-   `ntpupdate -s servername`  
-1. Please use `cat /proc/cpuinfo` to get CPU info.  
-1. Please use `cat /proc/meminfo` to get RAM info.  
-1. Please use `ulimit -n` to get max open file info.  
-1. Please use `cat /etc/timezone` get to timezone info.  
-1. `stats` is xdag command, export this information at least once per minute.  
-   `echo -e "stats\nexit\n" | ./xdag -i > stats.txt`
-1. `net conn` is xdag command, export this information at least once per minute.  
-   `echo -e "net conn\nexit\n" | ./xdag -i > netconn.txt`
+* Please use UTC time and sync time on pool server with nearest source from http://www.pool.ntp.org/  
+`ntpupdate -s servername`  
 
+* Please use `cat /proc/cpuinfo` to get CPU info.  
 
-  
+* Please use `cat /proc/meminfo` to get RAM info.  
+
+* Please modify `/etc/security/limits.conf` to set open file limit.  
+  Example:  
+`* soft nofile 65536`  
+`* hard nofile 65536`  
+
+* Please use `ulimit -a` to get max open file info.  
+
+* Please use `timedatectl` get to timezone info.  
+
+* `state` is xdag command, export this information at least once per minute.  
+`echo -e "state\nexit\n" | ./xdag -i > state.txt`  
+
+* `stats` is xdag command, export this information at least once per minute.  
+`echo -e "stats\nexit\n" | ./xdag -i > stats.txt`  
+
+* `net conn` is xdag command, export this information at least once per minute.  
+`echo -e "net conn\nexit\n" | ./xdag -i > netconn.txt`  
+
+* The public HTTP access links should be like below and updated at least once per minute:   
+http://pool.xdag.us/state.txt  
+http://pool.xdag.us/stats.txt  
+http://pool.xdag.us/netconn.txt  
+
+* Please set your firewall or iptable correctly for other pools to connect.  
+
 ---
 Maintainer:  [Frozen](https://github.com/xrdavies)
