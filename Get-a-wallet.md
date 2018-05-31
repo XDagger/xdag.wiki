@@ -161,25 +161,24 @@ Commands:
 Download binary file from [release page](https://github.com/XDagger/xdag/releases).  
 Unzip the zip file to what folder you want.
 
-### 2. Run
+### 2. Search a pool
+
+Click on "Select a pool", on the right, at website [https://xdag.io/index.html#services](https://xdag.io/index.html#services)
+
+### 3. Run
 
 For example: the miner with 2 CPU mining threads, in daemon mode, connected to the pool put.xdag.server.here:13654
 
-	$ ./xdag -m 2 -d pool.xdag.us:13654
+	$ ./xdag -p insert_here_pool_address
 	Enter random characters: [enter]
 		
 
-### 3. Already have an account
-Put your wallet.dat, dnet_key.dat and storage folder in this folder.
+### 4. Already have an account
+
+Copy your wallet.dat, dnet_key.dat and storage folder in this folder.
 Then run below command
 		
-	$./xdag -m 2 -d pool.xdag.us:13654
-
-### 4. Run terminal connected to the daemon in the same folder
-
-	$ ./xdag -i
-	xdag> help
-	[see help]
+	$./xdag -p insert_here_pool_address
 
 ### 5. See if you are connected to the pool
 
@@ -200,9 +199,16 @@ Then run below command
 
 	xdag> xfer [amount] [address]
 
-### 0. Terminate xdag process:
+### 9. Terminate xdag process:
 
-	xdag> terminate
+	xdag> exit
+
+### 10. Backup your wallet
+
+        Copy you wallet folder in a safe place, that isn't the same computer!
+        _Just wallet.dat file alone isn't enough to be able to restore the wallet!_
+        Try that even your backup works and that shows the same wallet address of
+        your original wallet.
 
 <a href="linux"></a>
 ## Linux
@@ -222,24 +228,22 @@ Then run below command
         $ cd xdag/client
         $ make
 
-### 4. Run
+### 4. Search a pool
+
+Click on "Select a pool", on the right, at website [https://xdag.io/index.html#services](https://xdag.io/index.html#services)
+
+### 5. Run
 For example: the miner with 2 CPU mining threads, in daemon mode, connected to the pool put.xdag.server.here:13654
 
-        $ ./xdag -m 2 -d pool.xdag.us:13654
+        $ ./xdag -p insert_here_pool_address
         Enter random characters: [enter]
         
 
-### 5. Already have an account
+### 6. Already have an account
 
 		Put your wallet.dat, dnet_key.dat and storage folder in this folder.
 		Then run below command
-		$./xdag -m 2 -d pool.xdag.us:13654
-
-### 6. Run terminal connected to the daemon in the same folder
-
-        $ ./xdag -i
-        xdag> help
-        [see help]
+		$./xdag -p insert_here_pool_address
 
 ### 7. See if you are connected to the pool
 
@@ -262,4 +266,11 @@ For example: the miner with 2 CPU mining threads, in daemon mode, connected to t
 
 ### 11. Terminate xdag process
 
-        xdag> terminate
+        xdag> exit
+
+### 12. Backup your wallet
+
+        Copy you wallet folder in a safe place, that isn't the same computer!
+        _Just wallet.dat file alone isn't enough to be able to restore the wallet!_
+        Try that even your backup works and that shows the same wallet address of
+        your original wallet.
