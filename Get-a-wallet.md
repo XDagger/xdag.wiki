@@ -163,7 +163,7 @@ Unzip the zip file to what folder you want.
 
 ### 2. Search a pool
 
-Click on "Select a pool", on the right, at website [https://xdag.io/index.html#services](https://xdag.io/index.html#services)
+Click on "Select a pool", on the right, at website [https://github.com/XDagger/xdag/wiki/Mineable-Pool-List](https://github.com/XDagger/xdag/wiki/Mineable-Pool-List)
 
 ### 3. Run
 
@@ -230,7 +230,7 @@ Then run below command
 
 ### 4. Search a pool
 
-Click on "Select a pool", on the right, at website [https://xdag.io/index.html#services](https://xdag.io/index.html#services)
+Click on "Select a pool", on the right, at website [https://github.com/XDagger/xdag/wiki/Mineable-Pool-List](https://github.com/XDagger/xdag/wiki/Mineable-Pool-List)
 
 ### 5. Run
 For example: the miner with 2 CPU mining threads, in daemon mode, connected to the pool put.xdag.server.here:13654
