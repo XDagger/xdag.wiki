@@ -41,17 +41,21 @@ You can also find the latest releases [here.](https://github.com/XDagger/xdag/re
 
 ![Xdagwallet Executable](https://i.imgur.com/ucaWYNm.png)
 
-###  4. Paste the address of your favorite pool in the corresponding box (Pool: poolip:port) and then click the **Connect** button
+### 4. Search a pool
+
+Click on "Select a pool", on the right, at website [https://github.com/XDagger/xdag/wiki/Mineable-Pool-List](https://github.com/XDagger/xdag/wiki/Mineable-Pool-List
+
+###  5. Paste the address of your favorite pool in the corresponding box (Pool: poolip:port) and then click the **Connect** button
 
 ![Pool input](https://i.imgur.com/t6bOVZ8.png)
 
-### 5. Set a password   
+### 6. Set a password   
 After clicking the **Connect** button, the wallet will ask you to set up a password, and a confirmation of it. You can let the password be blank at your own risk. Save this password in a secure location. If you lose the password, you will not be able to access your funds.  
 
 ![Password1](https://i.imgur.com/jJrZxhl.png)
 ![Password2](https://i.imgur.com/OF2x0Of.png)
 
-### 6. Set random key  
+### 7. Set random key  
 After you have setup your password, you will be asked to enter a random character sequence. It is recommended to choose a truly random or pseudo-random sequence.
 
 ![RandomKey](https://i.imgur.com/LzpN7NC.png)
@@ -62,7 +66,7 @@ The entered characters will be used to generate random keys. After that, the pro
 
 During this process, the wallet may not respond during a short time. Depending on the technical specification of your computer, it can take several minutes.  
 
-### 7. Done
+### 8. Done
 Now your wallet is running. You can see your address showed in the corresponding box (Account:). 
 
 ![Finished](https://i.imgur.com/Sl4nWvl.png)
@@ -91,27 +95,31 @@ You can also find the latest releases [here.](https://github.com/XDagger/xdag/re
 
 ### 2. Unpack the archive in any folder of your choice on your PC
 
-### 3. Create a bat file for ease of use
+### 3. Search a pool
+
+Click on "Select a pool", on the right, at website [https://github.com/XDagger/xdag/wiki/Mineable-Pool-List](https://github.com/XDagger/xdag/wiki/Mineable-Pool-List
+
+### 4. Create a bat file for ease of use
 
 Copy and paste the following in a Notepad document. Feel free to use your favorite pool address instead of the one we provide here.
 ```bat
-xdag -m 0 pool.socialpools.net:13655
+xdag -m 0 insert_here_pool_address
 ```
 
 Save this document as run.bat in the same folder as the wallet files you extracted earlier. When you want to start the wallet, you simply have to double click the bat file.
 
 ![Create bat file](https://i.imgur.com/VBjtebt.png)
 
-### 4. Run the CLI by double clicking the bat file
+### 5. Run the CLI by double clicking the bat file
 
-### 5. Create a password
+### 6. Create a password
 After running the bat file, the wallet will ask you to set up a password, and a confirmation of it. You can let the password be blank at your own risk. Save this password in a secure location. If you lose the password, you will not be able to access your funds.  
 
 Type in your password. Please note that it will not show up for security reasons.
 ![CLIPassword1](https://i.imgur.com/EzHQ4d9.png)
 ![CLIPassword2](https://i.imgur.com/VFlK4NT.png)
 
-### 6. Set random key  
+### 7. Set random key  
 After you have setup your password, you will be asked to enter a random character sequence. It is recommended to choose a truly random or pseudo-random sequence.
 
 ![CLIRandomKey](https://i.imgur.com/BDWHQSL.png)
@@ -124,12 +132,12 @@ During this process, the wallet will show the text *Generating host keys...*. De
 
 ![CLIGeneratingHostKey](https://i.imgur.com/7JsUtoN.png)
 
-### 7. Done
+### 8. Done
 Once the generation of host keys has finished, you will see the following output: 
 
 ![CLIFinished](https://i.imgur.com/OeU1ZaS.png)
 
-### 8. Help
+### 9. Help
 
 Use the help command to access the help documentation in the CLI. It is copied here for your convenience:
 
