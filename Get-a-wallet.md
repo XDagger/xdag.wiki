@@ -206,7 +206,7 @@ Then run below command
 ### 10. Backup your wallet
 
         Copy you wallet folder in a safe place, that isn't the same computer!
-        _Just wallet.dat file alone isn't enough to be able to restore the wallet!_
+        Just wallet.dat file alone isn't enough to be able to restore the wallet!
         Try that even your backup works and that shows the same wallet address of
         your original wallet.
 
@@ -271,6 +271,6 @@ For example: the miner with 2 CPU mining threads, in daemon mode, connected to t
 ### 12. Backup your wallet
 
         Copy you wallet folder in a safe place, that isn't the same computer!
-        _Just wallet.dat file alone isn't enough to be able to restore the wallet!_
+        Just wallet.dat file alone isn't enough to be able to restore the wallet!
         Try that even your backup works and that shows the same wallet address of
         your original wallet.
