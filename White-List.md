@@ -36,7 +36,9 @@
 |32|195.201.168.17:17775|Kbs1|Pool|https://xdagpool.com/|
 |33|47.100.202.206:56600|Hellotony|Pool|http://47.100.202.206/|30000:1:1:1:5000:1|
 |34|78.46.82.220:16775|Maximous|Pool|https://xdagmining.com/|20000:1:0:0:4096:1|
-
+|35|not whitelisted for now|Gavin|Pool|http://144.202.120.160:8889/stats.txt|4096:1:1:1:250:1|
+|36|not whitelisted for now|Edson|Pool|http://59.110.170.149:8000/stats.txt|8192:200:60:1:1:1:1|
+|37|not whitelisted for now|Darkmoon|Pool|http://xdag.dapool.co/|8192:2000:2000:1:1:1:1|
 ***
 
 ### POOL OWNERS' AGREEMENT
