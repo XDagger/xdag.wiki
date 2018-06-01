@@ -8,7 +8,7 @@
 ***
 Website: http://pool.xdag.us  
 Location: Japan  
-Pool: fee:1% - block:10% - direct:5% - donate:1%   
+Pool: fee:0% - block:10% - direct:5% - donate:1%   
 Mining port: **pool.xdag.us:13654**  
 Owner: Frozen  
 
@@ -36,7 +36,7 @@ Owner: Laywon
 ***
 Website: https://xdagmine.com/  
 Location: Singapore  
-Pool: fee:1% - block:1% - direct:1% - donate:2%     
+Pool: fee:1% - block:1% - direct:1% - donate:1%     
 Mining port: **xdagmine.com:13654**  
 Owner: Edward 
 
@@ -110,7 +110,7 @@ Owner: Maximous
 ***
 网址 http://pool.xdag.us  
 位置 日本  
-配置 矿池费1% 爆块奖励10% 参与奖励5% 捐赠社区1%   
+配置 矿池费0% 爆块奖励10% 参与奖励5% 捐赠社区1%   
 挖矿 **pool.xdag.us:13654**  
 池主 Frozen  
 
@@ -138,7 +138,7 @@ Owner: Maximous
 ***
 网址 https://xdagmine.com/  
 位置 新加坡  
-配置 矿池费1% 爆块奖励1% 参与奖励1% 捐赠社区2%   
+配置 矿池费1% 爆块奖励1% 参与奖励1% 捐赠社区1%   
 挖矿  **xdagmine.com:13654**  
 池主 Edward 
 
