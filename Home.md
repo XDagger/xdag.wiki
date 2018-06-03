@@ -9,6 +9,7 @@ Users signed in with GitHub can edit and add pages using the [browser](https://h
 ## Topics
 
 * [Brief Information](https://github.com/XDagger/xdag/wiki/Dagger-%5BXDAG%5D-information)  
+* [Get a wallet](https://github.com/XDagger/xdag/wiki/Get-a-wallet)  
 * [Getting started](https://github.com/XDagger/xdag/wiki/Getting-started)  
 * [Mineable Pools](https://github.com/XDagger/xdag/wiki/Mineable-Pool-List)  
 * [White Paper](https://github.com/XDagger/xdag/blob/master/WhitePaper.md)   [(Chinese Version)](https://github.com/XDagger/xdag/blob/master/WhitePaper%20zh-cn.md)  
