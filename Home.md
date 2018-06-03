@@ -9,12 +9,12 @@ Users signed in with GitHub can edit and add pages using the [browser](https://h
 ## Topics
 
 * [Brief Information](https://github.com/XDagger/xdag/wiki/Dagger-%5BXDAG%5D-information)  
-* [Getting started](https://github.com/XDagger/xdag/wiki/Get-a-wallet)  
+* [Getting started](https://github.com/XDagger/xdag/wiki/Getting-started)  
 * [Mineable Pools](https://github.com/XDagger/xdag/wiki/Mineable-Pool-List)  
 * [White Paper](https://github.com/XDagger/xdag/blob/master/WhitePaper.md)   [(Chinese Version)](https://github.com/XDagger/xdag/blob/master/WhitePaper%20zh-cn.md)  
 * [Protocol](https://github.com/XDagger/xdag/blob/master/Protocol.md)  
-* [How to contribute](https://github.com/XDagger/xdag/blob/master/Contributing.md)  
 * [JSON-RPC](https://github.com/XDagger/xdag/wiki/JSON-RPC-API)  
+* [How to contribute](https://github.com/XDagger/xdag/blob/master/Contributing.md)  
 * [Contributors](https://github.com/XDagger/xdag/blob/master/CONTRIBUTORS.md)  
 
 ## [License](https://github.com/XDagger/xdag/blob/master/LICENSE)
