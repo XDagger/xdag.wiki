@@ -17,7 +17,7 @@
 |13|183.236.166.17:13655|Water Bro|Pool|http://183.236.166.17:5000/stats.txt|
 |14|24.234.35.55:31333|TRUE|Explorer|-|
 |15|45.76.37.252:13654|Gribbly |Pool|https://eu.xdag.signal2noi.se/|
-|16|61.164.253.178:13655|Carfield|Pool|-|
+|16|61.164.253.178:13655|Carfield|Pool|http://61.164.253.178:8899/stats.txt|
 |17|95.216.36.234:16775|Filipo|Pool|http://xdagpool.org|
 |18|172.94.63.18:9797|Lukas|Pool|http://pool.xdagger.ml|
 |19|144.217.73.135:13655|Water Bro|Pool|http://139.99.120.77/stats.txt|
