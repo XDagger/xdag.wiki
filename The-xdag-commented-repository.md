@@ -1,6 +1,6 @@
 # The xdag commented repository
 
-It's a repository of xdag, not for use, but for read and write comments with the goal of understand and study how xdag works.
+It's a repository of xdag core source code, not for use, but for read and write comments with the goal of understand and study how xdag works.
 
 ## Contribution guidelines
 
