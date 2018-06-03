@@ -6,6 +6,7 @@
 * [JSON RPC API](https://github.com/XDagger/xdag/wiki/JSON-RPC-API)
 * [White List](https://github.com/XDagger/xdag/wiki/White-List)
 * [Mineable Pool List](https://github.com/XDagger/xdag/wiki/Mineable-Pool-List)
+* [XDAG commented repository](https://github.com/XDagger/xdag/wiki/The-xdag-commented-repository)
 
 ## 简体中文
 * [首页](https://github.com/XDagger/xdag/wiki/zh_CN-Home)
