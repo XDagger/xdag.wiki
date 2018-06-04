@@ -64,7 +64,7 @@ Owner: asdSd1n23ffd
 ***
 Website: https://xdagger.yourspool.com/  
 Location: Europe  
-Pool: fee:1% - block:0% - direc:98% - donate:1%   
+Pool: fee:1% - block:15% - direct:5% - donate:1%   
 Mining port: **xdag.yourspool.com:443**  
 Owner: Zyzakus  
 
