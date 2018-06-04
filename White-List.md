@@ -82,7 +82,7 @@ In your email request, please include this list and fill out everything.
    1. `state` through HTTP:  
    1. `stats` through HTTP:  
    1. `net conn` through HTTP:  
-   1. Pool frontedn link (optional):  
+   1. Pool frontend link (optional):  
 5. Pool Owner: (Discord username is better for communication.)  
 
 You will receive invitation to join Discord from pool@xdag.io.  
