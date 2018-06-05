@@ -68,8 +68,8 @@ Regarding whitelist additions, please send your requests to: pool@xdag.io. No ot
 
 In your email request, please include this list and fill out everything.
 
-1. Pool IP:  
-1. Pool Configuration:  
+1. Pool node IP and port:  
+1. Pool configuration:  
    1. Pool config:  
    1. NTP config:  
    1. Timezone config:  
@@ -83,9 +83,38 @@ In your email request, please include this list and fill out everything.
    1. `stats` through HTTP:  
    1. `net conn` through HTTP:  
    1. Pool frontend link (optional):  
-5. Pool Owner: (Discord username is better for communication.)  
+5. Pool owner: (Discord username is better for communication.)  
 
 You will receive invitation to join Discord from pool@xdag.io.  
+
+***
+
+**Example of a properly filled out request** (XDAG v0.2.3):
+
+1. Pool node IP and port: 52.69.99.30:13655
+2. Pool configuration:
+   1. Pool config: 52.69.99.30:13654:8192:1024:1024:1:10:5:1
+   1. NTP config: sudo ntpd -s pool.ntp.org
+   1. Timezone config:  
+   $timedatectl  
+   Local time: Tue 2018-06-05 18:00:05 UTC  
+   Universal time: Tue 2018-06-05 18:00:05 UTC  
+   RTC time: Sun 2018-05-27 14:02:59  
+   Time zone: Etc/UTC (UTC, +0000)  
+   Network time on: yes  
+   NTP synchronized: yes  
+   RTC in local TZ: no  
+3. Pool hardware configuration:  
+   1. CPU: Intel(R) Xeon(R) Platinum 8175M CPU @ 2.50GHz 16 Cores
+   1. RAM: 64GB 
+   1. Disk: 100GB + 300GB + 100GB SSD
+   1. Internet bandwidth: 10Gbps
+4. Pool frontend:  
+   1. state through HTTP: http://pool.xdag.us/state.txt
+   1. stats through HTTP: http://pool.xdag.us/stats.txt
+   1. net conn through HTTP: http://pool.xdag.us/netconn.txt
+   1. Pool frontend link (optional): http://pool.xdag.us/index.html
+5. Pool owner: Frozen (Discord: frozen#0085)
 
 ***
 
