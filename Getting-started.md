@@ -1,6 +1,7 @@
 ## Topic
 - [Installation](#Installation)  
 - [Setup a pool](#Setup-a-pool)  
+- [Setup test environment](#Setup-test-environment)
 
 ## Installation  
 
@@ -122,5 +123,19 @@ Build (Mac OS):
 
 
 ## Setup a pool  
-
 To be continue
+
+## Setup test environment  
+
+- Modify code 
+        Change `#define PREVENT_AUTO_REFRESH 0` to `#define PREVENT_AUTO_REFRESH 1` in netdb.c  
+
+- Build
+        Build your own version.  
+
+- Setup internal testnet  
+        1. Plan your testnet topology.  
+        2. Modify netdb-testnet.txt and netdb-white-testnet.txt with your IPs.  
+        3. Launch your hosts with `-t` option.  
+        4. Launch your miner/wallet with `-t` option.  
+        5. Currently only command line miner/wallet able to join testnet.  
