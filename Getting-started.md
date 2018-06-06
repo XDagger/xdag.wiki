@@ -3,10 +3,10 @@
 - [Usage (Windows GUI)](#usage-gui)
 - [Usage (command line)](#usage-cli)
 - [Backup and Recovery](#backup-recovery)
-- [Set up a pool](#set-up-a-pool)  
-- [Set up a test network environment](#set-up-test-environment)
+- [Set up a pool](#pool-setup)  
+- [Set up a test network environment](#testnet-setup)
 
-## Installation and Connecting
+## <a name="installation"></a> Installation and Connecting
 
 ### Binaries for Windows and MacOS
 
@@ -65,12 +65,12 @@
         $ cd ../client
 
 
-## Usage (Windows GUI)
+## <a name="usage-gui"></a> Usage (Windows GUI)
 
 todo
 
 
-## Usage (command line)
+## <a name="usage-cli"></a> Usage (command line)
 
 * Connecting to a pool
 
@@ -117,7 +117,7 @@ todo
       terminate
 
 
-## Backup and Recovery
+## <a name="backup-recovery"></a> Backup and Recovery
 
 * It is advised to back up the entire working directory, and store read-only.
 
@@ -125,10 +125,10 @@ todo
 
 * To recover, place the above noted files in your newly extracted or compiled client directory.        
 
-## Set up a pool  
+## <a name="pool-setup"></a> Set up a pool  
 Todo
 
-## Set up test environment  
+## <a name="testnet-setup"></a> Set up test network environment
 
 - Modify code 
         Change `#define PREVENT_AUTO_REFRESH 0` to `#define PREVENT_AUTO_REFRESH 1` in netdb.c  
