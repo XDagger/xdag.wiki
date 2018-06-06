@@ -166,7 +166,7 @@ Owner: Maximous
 ***
 网址 https://xdagger.yourspool.com/  
 位置 欧洲中部  
-配置 矿池费1% 爆块奖励0% 参与奖励98% 捐赠社区1%   
+配置 矿池费1% 爆块奖励15% 参与奖励5% 捐赠社区1%   
 挖矿  **xdag.yourspool.com:443**  
 池主  Zyzakus  
 
