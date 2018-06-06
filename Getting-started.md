@@ -1,131 +1,134 @@
 ## Topic
-- [Installation](#installation)  
-- [Setup a pool](#setup-a-pool)  
-- [Setup test environment](#setup-test-environment)
+- [Installation and Connecting](#installation)
+- [Usage (Windows GUI)](#usage-gui)
+- [Usage (command line)](#usage-cli)
+- [Backup and Recovery](#backup-recovery)
+- [Set up a pool](#set-up-a-pool)  
+- [Set up a test network environment](#set-up-test-environment)
 
-## Installation  
+## Installation and Connecting
 
-### Install and run (Linux):
+### Binaries for Windows and MacOS
 
-- Install dependencies:
+* Download the binary from the [release page](https://github.com/xdagger/xdag/releases)
+* Unextract the software
+* XDAG is run from and saves files within its own directory
+* For the command line version on Windows, please run from a `cmd` window
+* For MacOS, run from a `terminal` window
 
-		$ sudo dnf install git gcc openssl-devel
-		or
-		$ sudo apt-get install git gcc libssl-dev
 
-- Clone from the git repository:
+### Building from source for MacOS
 
-        $ git clone https://github.com/XDagger/xdag
-
-- Make:
-
-        $ cd xdag/client
-        $ make
-        
-- or automake
-
-        $ cd xdag/automake
-        $ autoreconf -if
-        $ ./configure
-        $ make
-
-- Run, for example, the miner with 2 CPU mining threads, in daemon mode, connected to the pool put.xdag.server.here:13654
-
-        $ ./xdag -m 2 -d put.xdag.server.here:13654
-        Enter random characters: [enter]
-        
-- Already have an account
-
-		Put your wallet.dat, dnet_key.dat and storage folder in this folder.
-		Then run below command
-		$./xdag -m 2 -d put.xdag.server.here:13654
-
-- Run terminal connected to the daemon in the same folder:
-
-        $ ./xdag -i
-        xdag> help
-        [see help]
-
-- See if you are connected to the pool:
-
-        xdag> state
-        [see state]
-
-- See your balance:
-
-        xdag> balance
-        [balance]
-
-- See your address:
-
-        xdag> account
-        [address]
-
-- Transfer funds to another address:
-
-        xdag> xfer [amount] [address]
-        
-
-### Run (Mac OS):  
-
-- Install:
-Download binary file from [release page](https://github.com/XDagger/xdag/releases).  
-Unzip the zip file to what folder you want.
-
-- Run, for example, the miner with 2 CPU mining threads, in daemon mode, connected to the pool put.xdag.server.here:13654
-
-		$ ./xdag -m 2 -d put.xdag.server.here:13654
-		Enter random characters: [enter]
-		
-- Already have an account
-Put your wallet.dat, dnet_key.dat and storage folder in this folder.
-Then run below command
-		
-		$./xdag -m 2 -d put.xdag.server.here:13654
-
-- Run terminal connected to the daemon in the same folder:
-
-		$ ./xdag -i
-		xdag> help
-		[see help]
-
-- See if you are connected to the pool:
-
-		xdag> state
-		[see state]
-
-- See your balance:
-
-		xdag> balance
-		[balance]
-
-- See your address:
-
-		xdag> account
-		[address]
-
-- Transfer funds to another address:
-
-		xdag> xfer [amount] [address]
-
-Build (Mac OS):  
-
-- Install dependencies:
+* Install dependencies
 
         $ brew install openssl
         $ ln -s /usr/local/opt/openssl/include/openssl /usr/local/include
         $ ln -s /usr/local/opt/openssl/lib/libssl.1.0.0.dylib /usr/local/lib/
     
-- Make
+* Clone from the git repository
+
+        $ git clone https://github.com/XDagger/xdag
+
+* Build the client
   
         $ cd xdag/client
         $ make
 
 
-## Setup a pool  
-To be continue
+### Building from source for Linux
 
-## Setup test environment  
+* Install dependencies
+
+        fedora $ sudo dnf install git gcc openssl-devel
+
+    or
+
+        debian $ sudo apt-get install git gcc libssl-dev
+
+* Clone from the git repository
+
+        $ git clone https://github.com/XDagger/xdag
+
+* Build the client
+
+    With make (old method)
+
+        $ cd xdag/client
+        $ make
+        
+    With automake (new method)
+
+        $ cd xdag/automake
+        $ autoreconf -if
+        $ ./configure
+        $ make
+        $ cd ../client
+
+
+## Usage (Windows GUI)
+
+todo
+
+
+## Usage (command line)
+
+* Connecting to a pool
+
+    * Windows
+
+            xdag -m 0 pool.address.here:13654
+
+    * MacOS and Linux
+
+            ./xdag -m 0 pool.address.here:13654
+
+* First run
+    * Upon the first run, you will be prompted to `enter random characters`.
+      
+      Do so. Make it long and very random. This is not a password.
+
+    * You will then be prompted for a wallet password. Enter one if desired, then hit OK.
+
+    * Generation will take some time; please be patient.
+
+    * When the software is ready, you will be presented with an `xdag >` prompt.
+
+* Get the pool connection status
+
+      state
+      [software state is shown]
+
+* Retrieve your balance
+
+      balance
+      [balance info is shown]
+
+* Show your XDAG address
+
+      account
+      [address with balance is shown]
+
+* Transfer funds to another address
+
+      xfer <amount> <address>
+        
+* Exit the software
+
+      terminate
+
+
+## Backup and Recovery
+
+* It is advised to back up the entire working directory, and store read-only.
+
+* The important files to keep are `wallet.dat`, `dnet_key.dat` and the `storage` folder.
+
+* To recover, place the above noted files in your newly extracted or compiled client directory.        
+
+## Set up a pool  
+Todo
+
+## Set up test environment  
 
 - Modify code 
         Change `#define PREVENT_AUTO_REFRESH 0` to `#define PREVENT_AUTO_REFRESH 1` in netdb.c  
