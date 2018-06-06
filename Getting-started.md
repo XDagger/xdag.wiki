@@ -1,7 +1,7 @@
 ## Topic
-- [Installation](#Installation)  
-- [Setup a pool](#Setup-a-pool)  
-- [Setup test environment](#Setup-test-environment)
+- [Installation](#installation)  
+- [Setup a pool](#setup-a-pool)  
+- [Setup test environment](#setup-test-environment)
 
 ## Installation  
 
