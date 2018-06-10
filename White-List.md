@@ -42,6 +42,9 @@
 |38|195.201.169.202:16775|Bitopia|Pool|http://xdag.jeepool.com/|20000:2000:450:1:1:1:1|
 |39|119.28.37.154:16775|w e|Pool|http://119.28.37.154/stats.txt|20000:0.5:1:1:200:0.5|
 |40|188.214.130.18:16775|Foodtrust|Pool|http://xdagme.com/|
+|41|92.223.72.45:16775|FionaAnan|Pool|http://xdag.dkssr.co/|8192:200:200:1:1:1:1|
+
+
 ***
 
 ### POOL OWNERS' AGREEMENT
