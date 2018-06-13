@@ -15,14 +15,14 @@ Owner: Frozen
 ***
 Website: http://xdagger.corpopool.com/  
 Location: Europe  
-Pool: fee:1% - block:1% - direc:1% - donate:1%   
+Pool: fee:1% - block:1% - direct:1% - donate:1%   
 Mining port: **xdag.corpopool.com:443**  
 Owner: AnotherYou  
 
 ***
 Website: http://xdagpool.com  
 Location: Germany 
-Pool: fee:1% - block:0% - direc:0% - donate:1%   
+Pool: fee:1% - block:0% - direct:0% - donate:1%   
 Mining port: **pool.xdagpool.com:13654**  
 Owner: kbs1  
 
@@ -43,21 +43,21 @@ Owner: Edward
 ***
 Website: http://xdag.coolmine.top/  
 Location: Singapore  
-Pool: fee:1% - block:1% - direc:1% - donate:1%   
+Pool: fee:1% - block:1% - direct:1% - donate:1%   
 Mining port: **xdag.coolmine.top:13654**  
 Owner: Alex  
 
 ***
 Website: http://172.105.216.53/stats.txt  
 Location: Japan  
-Pool: fee:1% - block:6% - direc:8% - donate:1%    
+Pool: fee:1% - block:6% - direct:8% - donate:1%    
 Mining port: **172.105.216.53:3355**  
 Owner: Khaak  
 
 ***
 Website: https://xdag.poolaroid.com/  
 Location: Germany
-Pool: fee:1% - block:0% - direc:80% - donate:1%   
+Pool: fee:1% - block:0% - direct:80% - donate:1%   
 Mining port: **xdag.poolaroid.cash:443**  
 Owner: asdSd1n23ffd  
 
@@ -71,31 +71,37 @@ Owner: Zyzakus
 ***
 Website: https://xdag.signal2noi.se/  
 Location: Germany  
-Pool: fee:0% - block:0% - direc:0% - donate:1%   
+Pool: fee:0% - block:0% - direct:0% - donate:1%   
 Mining port: **pool1.xdag.signal2noi.se:13655** | **pool1.xdag.signal2noi.se:443**  
 Owner: Gribbly  
 
 ***
 Website: http://xdag.pool.ga/  
 Location: Canada  
-Pool: fee:1% - block:1% - direc:1% - donate:1%   
+Pool: fee:1% - block:1% - direct:1% - donate:1%   
 Mining port: **142.44.143.234:777**  
 Owner: RamsesIII  
 
 ***
 Website: https://xdagpool.org/  
 Location: Finland  
-Pool: fee:1% - block:0% - direc:0% - donate:1%   
+Pool: fee:1% - block:0% - direct:0% - donate:1%   
 Mining port: **95.216.36.234:13654**  
 Owner: Filipo  
 
 ***
 Website: https://xdagmining.com/  
 Location: Germany  
-Pool: fee:1% - block:10% - direc:5% - donate:1%   
+Pool: fee:1% - block:10% - direct:5% - donate:1%   
 Mining port: **78.46.82.220:13654**  
 Owner: Maximous  
 
+***  
+Website: http://119.28.37.154/status
+Location: Hongkong
+Pool: fee:2% - block:0% - direct:0% - donate:1%  
+Mining port: **xdag.f2pool.com:13654**  
+Owner: w e
 
 ***  
 ***   
@@ -197,3 +203,10 @@ Owner: Maximous
 配置 矿池费1% 爆块奖励10% 参与奖励5% 捐赠社区1%   
 挖矿 **78.46.82.220:13654**  
 池主 Maximous  
+
+***
+网站 http://119.28.37.154/status  
+位置 香港  
+配置 矿池费2% 爆块奖励0% 参与奖励0% 捐赠社区1%   
+挖矿 **xdag.f2pool.com:13654**  
+池主 Maximous 
