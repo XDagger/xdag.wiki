@@ -218,6 +218,7 @@ Owner: 胖子爱吃肉&wiki
 挖矿 **xdag.f2pool.com:13654**  
 池主 Maximous 
 
+***
 网站 http://xdag.in:8080  
 位置 中国  
 配置 矿池费2% 爆块奖励1% 参与奖励1% 捐赠社区1%   
