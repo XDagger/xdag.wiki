@@ -104,6 +104,12 @@ Mining port: **xdag.f2pool.com:13654**
 Owner: w e
 
 ***  
+Website: http://xdag.in:8080
+Location: china
+Pool: fee:2% - block:1% - direct:1% - donate:1%  
+Mining port: **pool01.xdag.in:13654**  
+Owner: 胖子&wiki
+***  
 ***   
 
 ### 捐赠社区矿池列表
