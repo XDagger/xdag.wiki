@@ -31,14 +31,7 @@ Website: https://www.vspool.com/xdag
 Location: Germany, Singapore  
 Pool: fee:1% block reward:5% direct reward:10% donate:1%  
 Mining port: **xdag.vspool.com:13654 | cn.xdag.vspool.com:13654**  
-Owner: Laywon  
-
-***
-Website: https://xdagmine.com/  
-Location: Singapore  
-Pool: fee:1% - block:1% - direct:1% - donate:1%     
-Mining port: **xdagmine.com:13654**  
-Owner: Edward 
+Owner: Thomasab  
 
 ***
 Website: http://xdag.coolmine.top/  
@@ -146,14 +139,7 @@ Owner: Bitopia
 位置  德国、新加坡  
 配置  矿池费1% 爆块奖励5% 参与奖励10% 捐赠社区1%  
 挖矿 **xdag.vspool.com:13654** | **cn.xdag.vspool.com:13654**  
-池主 Laywon  
-
-***
-网址 https://xdagmine.com/  
-位置 新加坡  
-配置 矿池费1% 爆块奖励1% 参与奖励1% 捐赠社区1%   
-挖矿  **xdagmine.com:13654**  
-池主 Edward 
+池主 Thomasab  
 
 ***
 网址 http://xdag.coolmine.top/  
@@ -216,7 +202,7 @@ Owner: Bitopia
 位置 香港  
 配置 矿池费2% 爆块奖励0% 参与奖励0% 捐赠社区1%   
 挖矿 **xdag.f2pool.com:13654**  
-池主 Maximous 
+池主 w e  
 
 ***
 网站 http://xdag.jeepool.com/  
