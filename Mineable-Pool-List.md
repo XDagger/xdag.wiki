@@ -90,8 +90,8 @@ Mining port: **78.46.82.220:13654**
 Owner: Maximous  
 
 ***  
-Website: http://119.28.37.154/status
-Location: Hongkong
+Website: http://119.28.37.154/status  
+Location: Hongkong  
 Pool: fee:2% - block:0% - direct:0% - donate:1%  
 Mining port: **xdag.f2pool.com:13654**  
 Owner: w e
