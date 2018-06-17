@@ -21,6 +21,7 @@ The examples also do not include the URL/IP & port combination which must be the
 * [xdag_get_balance](#xdag_get_balance)  
 * [xdag_state](#xdag_state)  
 * [xdag_stats](#xdag_stats)  
+* [xdag_get_transactions](#xdag_get_transactions)  
 * [xdag_do_xfer](#xdag_do_xfer)  
  
 
@@ -152,6 +153,34 @@ curl -X POST --data '{"method":"xdag_stats", "params":[], "id":1}'
 	"error" : null, 
 	"id" : 1
 }
+```
+
+### xdag_get_transactions  
+Get transactions of specified address.
+
+#### Parameter
+1. `[{"address":"TO ADDRESS", "page":PAGE Index, "pagesize":PAGE SIZE}]`
+
+#### Returns
+`[{"direction":"DIRECTION", "address":"ADDRESS", "amount":"AMOUNT", "timestamp":"UTC TIMESTAMP"}]`
+
+#### Example
+```
+// Request
+curl -X POST --data '"method":"xdag_get_transactions", "params":[{"address":"ADDRESS", "page":0, "pagesize":50}]], "id":1}'
+
+// Result
+{
+	"result" : [{
+		  "direction": "input",
+		  "address": "ADDRESS",
+		  "amount": "10.111111",
+		  "timestamp": "2018-06-03 03:36:33.866 UTC"
+		}],
+	"error" : null, 
+	"id" : 1
+}
+
 ```
 
 ### xdag_do_xfer  
