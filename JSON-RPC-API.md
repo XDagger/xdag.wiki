@@ -162,7 +162,7 @@ Get transactions of specified address.
 1. `[{"address":"TO ADDRESS", "page":PAGE Index, "pagesize":PAGE SIZE}]`
 
 #### Returns
-`[{"direction":"DIRECTION", "address":"ADDRESS", "amount":"AMOUNT", "timestamp":"UTC TIMESTAMP"}]`
+`"total":TOTAL_NUMBER, "transactions":[{"direction":"DIRECTION", "address":"ADDRESS", "amount":"AMOUNT", "timestamp":"UTC TIMESTAMP"}]`
 
 #### Example
 ```
@@ -171,15 +171,19 @@ curl -X POST --data '"method":"xdag_get_transactions", "params":[{"address":"ADD
 
 // Result
 {
-	"result" : [{
-		  "direction": "input",
-		  "address": "ADDRESS",
-		  "amount": "10.111111",
-		  "timestamp": "2018-06-03 03:36:33.866 UTC"
-		}],
+	"result" : {
+		"total":1,
+		"transactions":[{
+			"direction": "input",
+			"address": "ADDRESS",
+			"amount": "10.111111",
+			"timestamp": "2018-06-03 03:36:33.866 UTC"
+		}]
+	},
 	"error" : null, 
 	"id" : 1
 }
+
 
 ```
 
