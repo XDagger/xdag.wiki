@@ -44,6 +44,8 @@
 |40|188.214.130.18:16775|Foodtrust|Pool|http://xdagme.com/|
 |41|92.223.72.45:16775|FionaAnan|Pool|http://xdag.dkssr.co/|8192:200:200:1:1:1:1|
 |42|52.71.124.24:18888|BravoJason|Pool|http://52.71.124.24/stats.txt|20000:400:400:0.5:1:1:1|
+|43|124.160.119.90:13655|Huopool|Pool|http://xdag.huopool.com|8192:2000:450:1:1:1:1|
+|44|54.36.51.229:13655|Deadfish212|Pool|http://xdagpooler.org/|8192:8192:8192:1:1:1:1|
 
 
 ***
