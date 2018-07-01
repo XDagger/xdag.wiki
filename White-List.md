@@ -46,8 +46,7 @@
 |42|52.71.124.24:18888|BravoJason|Pool|http://52.71.124.24/stats.txt|20000:400:400:0.5:1:1:1|
 |43|124.160.119.90:13655|Huopool|Pool|http://xdag.huopool.com|8192:2000:450:1:1:1:1|
 |44|54.36.51.229:13655|Deadfish212|Pool|http://xdagpooler.org/|8192:8192:8192:1:1:1:1|
-
-
+|45|5.189.132.84:16775|Nobody|Pool|http://amgpool.com/|20000:8192:8192:1:4:8:1|
 ***
 
 ### POOL OWNERS' AGREEMENT
