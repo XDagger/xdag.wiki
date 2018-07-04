@@ -23,6 +23,7 @@ The examples also do not include the URL/IP & port combination which must be the
 * [xdag_stats](#xdag_stats)  
 * [xdag_get_transactions](#xdag_get_transactions)  
 * [xdag_do_xfer](#xdag_do_xfer)  
+* [xdag_new_address](#xdag_new_address)  
  
 
 ## JSON RPC API Reference
@@ -206,6 +207,29 @@ curl -X POST --data '{"method":"xdag_do_xfer", "params":[{"amount":"0.1", "addre
 	"result" : [{
 		"block" : "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
 	}],
+	"error" : null, 
+	"id" : 1
+}
+
+```
+
+### xdag_new_address  
+Generate specified number of new addresses, default is 1.
+
+#### Parameter
+1. `[{"number":NUMBER}]`
+
+#### Returns
+`["ADDRESS","ADDRESS"]`
+
+#### Example
+```
+// Request
+curl -X POST --data '{"method":"xdag_new_address", "params":[{"number":1], "id":1}'
+
+// Result
+{
+	"result" : ["AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"],
 	"error" : null, 
 	"id" : 1
 }
