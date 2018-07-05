@@ -168,7 +168,7 @@ Get transactions of specified address.
 #### Example
 ```
 // Request
-curl -X POST --data '"method":"xdag_get_transactions", "params":[{"address":"ADDRESS", "page":0, "pagesize":50}]], "id":1}'
+curl -X POST --data '"method":"xdag_get_transactions", "params":[{"address":"ADDRESS", "page":0, "pagesize":50}], "id":1}'
 
 // Result
 {
@@ -225,7 +225,7 @@ Generate specified number of new addresses, default is 1.
 #### Example
 ```
 // Request
-curl -X POST --data '{"method":"xdag_new_address", "params":[{"number":1], "id":1}'
+curl -X POST --data '{"method":"xdag_new_address", "params":[{"number":1}], "id":1}'
 
 // Result
 {
