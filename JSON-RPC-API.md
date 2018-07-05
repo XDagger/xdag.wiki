@@ -21,7 +21,7 @@ The examples also do not include the URL/IP & port combination which must be the
 * [xdag_get_balance](#xdag_get_balance)  
 * [xdag_state](#xdag_state)  
 * [xdag_stats](#xdag_stats)  
-* [xdag_get_transactions](#xdag_get_transactions)  
+* [xdag_get_transactions](#xdag_get_transactions) ***ONLY AVAILABLE FOR POOL***   
 * [xdag_do_xfer](#xdag_do_xfer)  
 * [xdag_new_address](#xdag_new_address)  
  
