@@ -147,7 +147,8 @@ Return current stats of connected node.
 none
 
 #### Returns  
-```[
+```
+[
     {
       "hashrate": "HASH RATE",
       "totalhashrate": "TOTAL HASH RATE",
@@ -164,7 +165,8 @@ none
       "supply": "SUPPLY",
       "totalsupply": "TOTAL SUPPLY"
     }
-  ]```
+  ]
+```
   
 #### Example
 
@@ -206,7 +208,8 @@ Return the block information.
 1. ```DATA``` The address or hash of the block to be listed.
 
 #### Returns
-```[
+```
+[
   {
     "address": "BLOCK ADDRESS",
     "amount": "BLOCK AMOUNT",
@@ -214,9 +217,10 @@ Return the block information.
     "state": "BLOCK STATE",
     "timestamp": "2018-06-03 03:36:33.866 UTC"
   }
-]```
+]
+```
 
-#### Example
+#### Example  
 ```
 // Request
 curl -X POST --data '{"method":"xdag_get_account", "params":["ADDRESS"], "id":1}'
@@ -241,13 +245,15 @@ curl -X POST --data '{"method":"xdag_get_account", "params":["ADDRESS"], "id":1}
 ### xdag_get_transactions  
 Get transactions of specified address.
 
-#### Parameter
-1. ```[{"address":"TO ADDRESS", "page":PAGE Index, "pagesize":PAGE SIZE}]```
+#### Parameter  
+1. ```[{"address":"TO ADDRESS", "page":PAGE INDEX, "pagesize":PAGE SIZE}]```
 
-#### Returns
-```"total":TOTAL_NUMBER, "transactions":[{"direction":"DIRECTION", "address":"ADDRESS", "amount":"AMOUNT", "timestamp":"UTC TIMESTAMP"}]```
+#### Returns  
+```
+{["total":TOTAL_COUNT, "transactions":[{"direction":"DIRECTION", "address":"ADDRESS", "amount":"AMOUNT", "timestamp":"UTC TIMESTAMP"}]}
+```
 
-#### Example
+#### Example  
 ```
 // Request
 curl -X POST --data '{"method":"xdag_get_transactions", "params":[{"address":"ADDRESS", "page":0, "pagesize":50}], "id":1}'
@@ -272,13 +278,13 @@ curl -X POST --data '{"method":"xdag_get_transactions", "params":[{"address":"AD
 ### xdag_do_xfer  
 Do transaction to specified address.
 
-#### Parameter
+#### Parameter  
 1. ```[{"amount":"AMOUNT", "address":"TO ADDRESS"}]```
 
-#### Returns
+#### Returns  
 ```[{"block":"TRANSACTION BLOCK ADDRESS"}]```
 
-#### Example
+#### Example  
 ```
 // Request
 curl -X POST --data '{"method":"xdag_do_xfer", "params":[{"amount":"0.1", "address":"FQglVQtb60vQv2DOWEUL7yh3smtj7g1s"}], "id":1}'
@@ -298,15 +304,15 @@ curl -X POST --data '{"method":"xdag_do_xfer", "params":[{"amount":"0.1", "addre
 Generate specified number of new addresses, default is 1.
 
 #### Parameter
-1. `[{"number":NUMBER}]`
+1. ```[{"count":COUNT}]```
 
 #### Returns
-`["ADDRESS","ADDRESS"]`
+```["ADDRESS","ADDRESS"]```
 
 #### Example
 ```
 // Request
-curl -X POST --data '{"method":"xdag_new_address", "params":[{"number":1}], "id":1}'
+curl -X POST --data '{"method":"xdag_new_address", "params":[{"count":1}], "id":1}'
 
 // Result
 {
