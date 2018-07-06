@@ -21,6 +21,7 @@ The examples also do not include the URL/IP & port combination which must be the
 * [xdag_get_balance](#xdag_get_balance)  
 * [xdag_state](#xdag_state)  
 * [xdag_stats](#xdag_stats)  
+* [xdag_get_block_info](#xdag_get_block_info) ***ONLY AVAILABLE FOR POOL***   
 * [xdag_get_transactions](#xdag_get_transactions) ***ONLY AVAILABLE FOR POOL***   
 * [xdag_do_xfer](#xdag_do_xfer)  
 * [xdag_new_address](#xdag_new_address)  
@@ -36,7 +37,7 @@ Return the xdag node version.
 NA
 
 #### Returns
-`[{"version":VERSION}]`
+```[{"version":VERSION}]```
 
 #### Example
 ```
@@ -59,10 +60,10 @@ curl -X POST --data '{"method":"xdag_version", "params":[], "id":1}'
 Return the account information.
 
 #### Parameter
-1. `DATA` The number of account to be listed. Default is 20. [Optional]
+1. ```DATA``` The number of account to be listed. Default is 20. [Optional]
 
 #### Returns
-`[{"address":ADDRESS, "balance":BALANCE, "key":KEY}]`
+```[{"address":ADDRESS, "balance":BALANCE, "key":KEY}]```
 
 #### Example
 ```
@@ -92,10 +93,10 @@ curl -X POST --data '{"method":"xdag_get_account", "params":["20"], "id":1}'
 Return the balance of specified account
 
 #### Parameter
-1. `DATA` The specified account address. Default is current address. [Optional]
+1. ```DATA``` The specified account address. Default is current address. [Optional]
 
 #### Returns
-`[{"balance":"BALANCE"}]`
+```[{"balance":"BALANCE"}]```
 
 #### Example
 ```
@@ -121,6 +122,9 @@ Return current state of connected node.
 #### Parameter
 none
 
+#### Returns  
+```["state":"CURRENT STATE"]```
+
 #### Example
 
 ```
@@ -142,6 +146,26 @@ Return current stats of connected node.
 #### Parameter
 none
 
+#### Returns  
+```[
+    {
+      "hashrate": "HASH RATE",
+      "totalhashrate": "TOTAL HASH RATE",
+      "hosts": "HOSTS",
+      "totalhosts": "TOTAL HOSTS",
+      "blocks": "BLOCKS",
+      "totalblocks": "TOTAL BLOCKS",
+      "mainblocks": "MAIN BLOCKS",
+      "totalmainblocks": "TOTAL MAIN BLOCKS",
+      "orphanblocks": "ORPHAN BLOCKS",
+      "waitsyncblocks": "WAIT SYNC BLOCKS",
+      "difficulty": "DIFFICULTY",
+      "maxdifficulty": "MAX DIFFICULTY",
+      "supply": "SUPPLY",
+      "totalsupply": "TOTAL SUPPLY"
+    }
+  ]```
+  
 #### Example
 
 ```
@@ -150,20 +174,78 @@ curl -X POST --data '{"method":"xdag_stats", "params":[], "id":1}'
 
 // Result
 {
-	"result" : ["current hashrate"],
-	"error" : null, 
-	"id" : 1
+  "result": [
+    {
+      "hashrate": "HASH RATE",
+      "totalhashrate": "TOTAL HASH RATE",
+      "hosts": "HOSTS",
+      "totalhosts": "TOTAL HOSTS",
+      "blocks": "BLOCKS",
+      "totalblocks": "TOTAL BLOCKS",
+      "mainblocks": "MAIN BLOCKS",
+      "totalmainblocks": "TOTAL MAIN BLOCKS",
+      "orphanblocks": "ORPHAN BLOCKS",
+      "waitsyncblocks": "WAIT SYNC BLOCKS",
+      "difficulty": "DIFFICULTY",
+      "maxdifficulty": "MAX DIFFICULTY",
+      "supply": "SUPPLY",
+      "totalsupply": "TOTAL SUPPLY"
+    }
+  ],
+  "error": null,
+  "id": 1
 }
+
+```
+
+### xdag_get_block_info    
+
+Return the block information.
+
+#### Parameter
+1. ```DATA``` The address or hash of the block to be listed.
+
+#### Returns
+```[
+  {
+    "address": "BLOCK ADDRESS",
+    "amount": "BLOCK AMOUNT",
+    "flags": "BLOCK FLAGS",
+    "state": "BLOCK STATE",
+    "timestamp": "2018-06-03 03:36:33.866 UTC"
+  }
+]```
+
+#### Example
+```
+// Request
+curl -X POST --data '{"method":"xdag_get_account", "params":["ADDRESS"], "id":1}'
+
+// Result
+{
+  "result": [
+    {
+      "address": "BLOCK ADDRESS",
+      "amount": "BLOCK AMOUNT",
+      "flags": "BLOCK FLAGS",
+      "state": "BLOCK STATE",
+      "timestamp": "2018-06-03 03:36:33.866 UTC"
+    }
+  ],
+  "error": null,
+  "id": 1
+}
+
 ```
 
 ### xdag_get_transactions  
 Get transactions of specified address.
 
 #### Parameter
-1. `[{"address":"TO ADDRESS", "page":PAGE Index, "pagesize":PAGE SIZE}]`
+1. ```[{"address":"TO ADDRESS", "page":PAGE Index, "pagesize":PAGE SIZE}]```
 
 #### Returns
-`"total":TOTAL_NUMBER, "transactions":[{"direction":"DIRECTION", "address":"ADDRESS", "amount":"AMOUNT", "timestamp":"UTC TIMESTAMP"}]`
+```"total":TOTAL_NUMBER, "transactions":[{"direction":"DIRECTION", "address":"ADDRESS", "amount":"AMOUNT", "timestamp":"UTC TIMESTAMP"}]```
 
 #### Example
 ```
@@ -185,17 +267,16 @@ curl -X POST --data '{"method":"xdag_get_transactions", "params":[{"address":"AD
 	"id" : 1
 }
 
-
 ```
 
 ### xdag_do_xfer  
 Do transaction to specified address.
 
 #### Parameter
-1. `[{"amount":"AMOUNT", "address":"TO ADDRESS"}]`
+1. ```[{"amount":"AMOUNT", "address":"TO ADDRESS"}]```
 
 #### Returns
-`[{"block":"TRANSACTION BLOCK ADDRESS"}]`
+```[{"block":"TRANSACTION BLOCK ADDRESS"}]```
 
 #### Example
 ```
