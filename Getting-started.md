@@ -31,19 +31,29 @@
 
 * Build the client
   
+    With make
+
         $ cd xdag/client
         $ make
+        
+    With automake
+
+        $ cd xdag/automake
+        $ autoreconf -if
+        $ ./configure
+        $ make
+        $ cd ../client
 
 
 ### Building from source for Linux
 
 * Install dependencies
 
-        fedora $ sudo dnf install git gcc openssl-devel
+        fedora $ sudo dnf install git gcc openssl-devel libgmp-dev
 
     or
 
-        debian $ sudo apt-get install git gcc libssl-dev
+        debian $ sudo apt-get install git gcc libssl-dev libgmp-dev
 
 * Clone from the git repository
 
