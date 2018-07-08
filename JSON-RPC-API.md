@@ -205,7 +205,7 @@ curl -X POST --data '{"method":"xdag_stats", "params":[], "id":1}'
 Return the block information.
 
 #### Parameter
-1. ```DATA``` The address or hash of the block to be listed.
+1. ```ADDRESS``` The address or hash of the block to be listed.
 
 #### Returns
 ```
@@ -223,7 +223,7 @@ Return the block information.
 #### Example  
 ```
 // Request
-curl -X POST --data '{"method":"xdag_get_account", "params":["ADDRESS"], "id":1}'
+curl -X POST --data '{"method":"xdag_get_block_info", "params":["ADDRESS"], "id":1}'
 
 // Result
 {
