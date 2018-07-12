@@ -47,6 +47,7 @@
 |43|124.160.119.90:13655|Huopool|Pool|http://xdag.huopool.com|8192:2000:450:1:1:1:1|
 |44|54.36.51.229:13655|Deadfish212|Pool|http://xdagpooler.org/|8192:8192:8192:1:1:1:1|
 |45|5.189.132.84:16775|Nobody|Pool|http://amgpool.com/|20000:8192:8192:1:4:8:1|
+|46|47.75.155.226:16775|AnotherMe|Pool|http://47.75.155.226/stats.txt|20000:1:0:0:4096:1|
 ***
 
 ### POOL OWNERS' AGREEMENT
