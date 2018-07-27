@@ -48,6 +48,8 @@
 |44|54.36.51.229:13655|Deadfish212|Pool|http://xdagpooler.org/|8192:8192:8192:1:1:1:1|
 |45|5.189.132.84:16775|Nobody|Pool|http://amgpool.com/|20000:8192:8192:1:4:8:1|
 |46|47.75.155.226:16775|AnotherMe|Pool|http://47.75.155.226/stats.txt|20000:1:0:0:4096:1|
+|47|111.231.212.158:16775|Bagger|Pool|http://111.231.212.158/stats.txt|8192:2000:450:2:0:0:1|
+
 ***
 
 ### POOL OWNERS' AGREEMENT
