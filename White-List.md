@@ -15,7 +15,7 @@
 |11|172.105.216.53:3356|Khaak|Pool|http://172.105.216.53/|4096:1.00:6.00:8.00:1024:2.00|
 |12|175.155.35.5:19999|ncgege|Pool|http://xdag.xdpool.com/stats.txt|
 |13|145.239.232.52:13655|Water Bro|Pool|http://183.236.166.17:5000/stats.txt|
-|14|24.234.35.55:31333|TRUE|Explorer|-|
+|14|
 |15|45.76.37.252:13654|Gribbly |Pool|https://eu.xdag.signal2noi.se/|
 |16|61.164.253.178:13655|Carfield|Pool|http://xdag.in:8080/|
 |17|95.216.36.234:16775|Filipo|Pool|http://xdagpool.org|
@@ -35,7 +35,7 @@
 |31|195.201.168.17:16775|Kbs1|Explorer|https://explorer.xdag.io/|
 |32|195.201.168.17:17775|Kbs1|Pool|https://xdagpool.com/|
 |33|47.100.202.206:56600|Hellotony|Pool|http://47.100.202.206/|30000:1:1:1:5000:1|
-|34|88.99.254.6:16775|Maximous|Pool|https://xdagmining.com/|20000:1:0:0:4096:1|
+|34|
 |35|144.202.120.160:13655|Gavin|Explorer|http://explorer.xdag.kim/|4096:1:1:1:250:1|
 |36|59.110.170.149:13655|Edson|Pool|http://59.110.170.149:8000/stats.txt|8192:200:60:1:1:1:1|
 |37|92.223.80.93:16775|Darkmoon|Pool|http://xdag.dapool.co/|8192:2000:2000:1:1:1:1|
