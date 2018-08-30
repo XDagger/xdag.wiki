@@ -14,7 +14,7 @@
 |10|148.251.189.108:13655|Laywon|Pool|http://148.251.189.108/stats.txt|4096:0.00:0.00:0.00:10240:0.00|
 |11|172.105.216.53:3356|Khaak|Pool|http://172.105.216.53/|4096:1.00:6.00:8.00:1024:2.00|
 |12|175.155.35.5:19999|ncgege|Pool|http://xdag.xdpool.com/stats.txt|
-|13|145.239.232.52:13655|Water Bro|Pool|http://183.236.166.17:5000/stats.txt|
+|13|
 |14|83.219.150.219:16775|devalex|Pool|http://xd.frostypool.com/stats.txt|2100:1600:2100:1:0:0:0|
 |15|45.76.37.252:13654|Gribbly |Pool|https://eu.xdag.signal2noi.se/|
 |16|61.164.253.178:13655|Carfield|Pool|http://xdag.in:8080/|
@@ -51,7 +51,7 @@
 |47|111.231.212.158:16775|Bagger|Pool|http://111.231.212.158/stats.txt|8192:2000:450:2:0:0:1|
 |48|192.99.147.126:16775|Kbs1|Pool|http://ca1.xdag.org||
 |49|192.99.147.126:17775|Kbs1|Pool|http://ca2.xdag.org||
-
+|50|92.223.67.30:13655|WaterBro|Pool|92.223.67.30/stats.txt||
 ***
 
 ### POOL OWNERS' AGREEMENT
