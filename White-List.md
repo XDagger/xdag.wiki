@@ -15,7 +15,7 @@
 |11|172.105.216.53:3356|Khaak|Pool|http://172.105.216.53/|4096:1.00:6.00:8.00:1024:2.00|
 |12|175.155.35.5:19999|ncgege|Pool|http://xdag.xdpool.com/stats.txt|
 |13|145.239.232.52:13655|Water Bro|Pool|http://183.236.166.17:5000/stats.txt|
-|14|
+|14|83.219.150.219:16775|devalex|Pool|http://xd.frostypool.com/stats.txt|2100:1600:2100:1:0:0:0|
 |15|45.76.37.252:13654|Gribbly |Pool|https://eu.xdag.signal2noi.se/|
 |16|61.164.253.178:13655|Carfield|Pool|http://xdag.in:8080/|
 |17|95.216.36.234:16775|Filipo|Pool|http://xdagpool.org|
@@ -24,7 +24,7 @@
 |20|104.40.243.113:31337|Zyzakus|Pool|https://xdagger.yourspool.com/|8192:1024:1024:1.00:0.00:98.00:1.00|
 |21|52.69.99.30:13655|Frozen|Pool|http://xdag.us/index.html|
 |22|124.161.87.210:13655|ncgege|Pool|http://stats2.xdpool.com/stats/stats.txt|
-|23|149.28.131.30:16775|Alex|Pool|http://xdag.coolmine.top/|
+|23|139.99.124.162:16775|Alex|Pool|http://xdag.coolmine.top/|
 |24|52.83.132.76:13655|Wiki|Pool|http://52.83.132.76:8889/stats.txt|
 |25|54.39.28.77:13654|James-Lu|Pool|http://xdagcn.com|
 |26|52.83.192.224:13655|Laocui|Pool|http://52.83.192.224:888/stats.txt|4096:1:1:1:250:1|
@@ -35,7 +35,7 @@
 |31|195.201.168.17:16775|Kbs1|Explorer|https://explorer.xdag.io/|
 |32|195.201.168.17:17775|Kbs1|Pool|https://xdagpool.com/|
 |33|47.100.202.206:56600|Hellotony|Pool|http://47.100.202.206/|30000:1:1:1:5000:1|
-|34|
+|34|47.100.254.68:13654|Fire5678|Pool|http://xdag.666pool.cn/|20000:2000:450:1:1:1:1
 |35|144.202.120.160:13655|Gavin|Explorer|http://explorer.xdag.kim/|4096:1:1:1:250:1|
 |36|59.110.170.149:13655|Edson|Pool|http://59.110.170.149:8000/stats.txt|8192:200:60:1:1:1:1|
 |37|92.223.80.93:16775|Darkmoon|Pool|http://xdag.dapool.co/|8192:2000:2000:1:1:1:1|
@@ -49,6 +49,8 @@
 |45|5.189.132.84:16775|Nobody|Pool|http://amgpool.com/|20000:8192:8192:1:4:8:1|
 |46|47.75.155.226:16775|AnotherMe|Pool|http://47.75.155.226/stats.txt|20000:1:0:0:4096:1|
 |47|111.231.212.158:16775|Bagger|Pool|http://111.231.212.158/stats.txt|8192:2000:450:2:0:0:1|
+|48|192.99.147.126:16775|Kbs1|Pool|ca1.xdag.org||
+|49|192.99.147.126:17775|Kbs1|Pool|ca2.xdag.org||
 
 ***
 
