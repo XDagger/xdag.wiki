@@ -15,6 +15,7 @@ Quick links:
 3. [Linux](#linux)
 
 <a href="gui"></a>
+
 ## GUI
 
 ### 1. Download the appropriate zip archive
@@ -46,17 +47,19 @@ You can also find the latest releases [here.](https://github.com/XDagger/xdag/re
 
 Click on "Select a pool", on the right, at website [https://xdag.io/pools](https://xdag.io/pools)
 
-###  5. Paste the address of your favorite pool in the corresponding box (Pool: poolip:port) and then click the **Connect** button
+### 5. Paste the address of your favorite pool in the corresponding box (Pool: poolip:port) and then click the **Connect** button
 
 ![Pool input](https://i.imgur.com/t6bOVZ8.png)
 
-### 6. Set a password   
+### 6. Set a password
+
 After clicking the **Connect** button, the wallet will ask you to set up a password, and a confirmation of it. You can let the password be blank at your own risk. Save this password in a secure location. If you lose the password, you will not be able to access your funds.  
 
 ![Password1](https://i.imgur.com/jJrZxhl.png)
 ![Password2](https://i.imgur.com/OF2x0Of.png)
 
-### 7. Set random key  
+### 7. Set random key
+
 After you have setup your password, you will be asked to enter a random character sequence. It is recommended to choose a truly random or pseudo-random sequence.
 
 ![RandomKey](https://i.imgur.com/LzpN7NC.png)
@@ -68,11 +71,13 @@ The entered characters will be used to generate random keys. After that, the pro
 During this process, the wallet may not respond during a short time. Depending on the technical specification of your computer, it can take several minutes.  
 
 ### 8. Done
+
 Now your wallet is running. You can see your address showed in the corresponding box (Account:). 
 
 ![Finished](https://i.imgur.com/Sl4nWvl.png)
 
 <a name="cli"></a>
+
 ## CLI
 
 ### 1. Download the appropriate zip archive
@@ -98,11 +103,12 @@ You can also find the latest releases [here.](https://github.com/XDagger/xdag/re
 
 ### 3. Search a pool
 
-Click on "Select a pool", on the right, at website [https://github.com/XDagger/xdag/wiki/Mineable-Pool-List](https://github.com/XDagger/xdag/wiki/Mineable-Pool-List
+Click on "Select a pool", on the right, at website [https://xdag.io/pools](https://xdag.io/pools)
 
 ### 4. Create a bat file for ease of use
 
 Copy and paste the following in a Notepad document. Feel free to use your favorite pool address instead of the one we provide here.
+
 ```bat
 xdag -m 0 insert_here_pool_address
 ```
@@ -120,7 +126,8 @@ Type in your password. Please note that it will not show up for security reasons
 ![CLIPassword1](https://i.imgur.com/EzHQ4d9.png)
 ![CLIPassword2](https://i.imgur.com/VFlK4NT.png)
 
-### 7. Set random key  
+### 7. Set random key
+
 After you have setup your password, you will be asked to enter a random character sequence. It is recommended to choose a truly random or pseudo-random sequence.
 
 ![CLIRandomKey](https://i.imgur.com/BDWHQSL.png)
@@ -134,7 +141,8 @@ During this process, the wallet will show the text *Generating host keys...*. De
 ![CLIGeneratingHostKey](https://i.imgur.com/7JsUtoN.png)
 
 ### 8. Done
-Once the generation of host keys has finished, you will see the following output: 
+
+Once the generation of host keys has finished, you will see the following output:
 
 ![CLIFinished](https://i.imgur.com/OeU1ZaS.png)
 
@@ -163,6 +171,7 @@ Commands:
 ```
 
 <a href="macos"></a>
+
 ## MacOS
 
 ### 1. Install
@@ -214,72 +223,73 @@ Then run below command
 
 ### 10. Backup your wallet
 
-        Copy you wallet folder in a safe place, that isn't the same computer!
-        Just wallet.dat file alone isn't enough to be able to restore the wallet!
-        Try that even your backup works and that shows the same wallet address of
-        your original wallet.
+	Copy you wallet folder in a safe place, that isn't the same computer!
+	Just wallet.dat file alone isn't enough to be able to restore the wallet!
+	Try that even your backup works and that shows the same wallet address of
+	your original wallet.
 
 <a href="linux"></a>
+
 ## Linux
 
 ### 1. Install dependencies
 
-        $ sudo dnf install git gcc openssl-devel
-           or
+	$ sudo dnf install git gcc openssl-devel
+	   or
 	$ sudo apt-get install git gcc libssl-dev
 
 ### 2. Clone from the git repository
 
-        $ git clone https://github.com/XDagger/xdag
+	$ git clone https://github.com/XDagger/xdag
 
 ### 3. Make
 
-        $ cd xdag/client
-        $ make
+	$ cd xdag/client
+	$ make
 
 ### 4. Search a pool
 
 Click on "Select a pool", on the right, at website [https://xdag.io/pools](https://xdag.io/pools)
 
 ### 5. Run
+
 For example: the miner with 2 CPU mining threads, in daemon mode, connected to the pool put.xdag.server.here:13654
 
-        $ ./xdag insert_here_pool_address
-        Enter random characters: [enter]
-        
+	$ ./xdag insert_here_pool_address
+	Enter random characters: [enter]
 
 ### 6. Already have an account
 
-		Put your wallet.dat, dnet_key.dat and storage folder in this folder.
-		Then run below command
-		$./xdag insert_here_pool_address
+	Put your wallet.dat, dnet_key.dat and storage folder in this folder.
+	Then run below command
+	$./xdag insert_here_pool_address
 
 ### 7. See if you are connected to the pool
 
-        xdag> state
-        [see state]
+	xdag> state
+	[see state]
 
 ### 8. See your balance
 
-        xdag> balance
-        [balance]
+	xdag> balance
+	[balance]
 
 ### 9. See your address
 
-        xdag> account
-        [address]
+	xdag> account
+	[address]
 
 ### 10. Transfer funds to another address
 
-        xdag> xfer [amount] [address]
+	xdag> xfer [amount] [address]
 
 ### 11. Terminate xdag process
 
-        xdag> exit
+	xdag> exit
 
 ### 12. Backup your wallet
 
-        Copy you wallet folder in a safe place, that isn't the same computer!
-        Just wallet.dat file alone isn't enough to be able to restore the wallet!
-        Try that even your backup works and that shows the same wallet address of
-        your original wallet.
+	Copy you wallet folder in a safe place, that isn't the same computer!
+	Just wallet.dat file alone isn't enough to be able to restore the wallet!
+	Try that even your backup works and that shows the same wallet address of
+	your original wallet.
