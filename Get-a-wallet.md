@@ -1,7 +1,8 @@
 # XDAG Wallets how-to
 
 <details>
-<summary>2018/05/29 Updated</summary>
+<summary>2018/09/13 Updated</summary>
+2018/05/29 Updated<br>
 2018/4/11 Updated<br>
 2018/4/5 Published<br>
 </details><br>
@@ -43,7 +44,7 @@ You can also find the latest releases [here.](https://github.com/XDagger/xdag/re
 
 ### 4. Search a pool
 
-Click on "Select a pool", on the right, at website [https://github.com/XDagger/xdag/wiki/Mineable-Pool-List](https://github.com/XDagger/xdag/wiki/Mineable-Pool-List
+Click on "Select a pool", on the right, at website [https://xdag.io/pools](https://xdag.io/pools)
 
 ###  5. Paste the address of your favorite pool in the corresponding box (Pool: poolip:port) and then click the **Connect** button
 
@@ -171,13 +172,13 @@ Unzip the zip file to what folder you want.
 
 ### 2. Search a pool
 
-Click on "Select a pool", on the right, at website [https://github.com/XDagger/xdag/wiki/Mineable-Pool-List](https://github.com/XDagger/xdag/wiki/Mineable-Pool-List)
+Click on "Select a pool", on the right, at website [https://xdag.io/pools](https://xdag.io/pools)
 
 ### 3. Run
 
 For example: the miner with 2 CPU mining threads, in daemon mode, connected to the pool put.xdag.server.here:13654
 
-	$ ./xdag -p insert_here_pool_address
+	$ ./xdag insert_here_pool_address
 	Enter random characters: [enter]
 		
 
@@ -186,7 +187,7 @@ For example: the miner with 2 CPU mining threads, in daemon mode, connected to t
 Copy your wallet.dat, dnet_key.dat and storage folder in this folder.
 Then run below command
 		
-	$./xdag -p insert_here_pool_address
+	$./xdag insert_here_pool_address
 
 ### 5. See if you are connected to the pool
 
@@ -238,12 +239,12 @@ Then run below command
 
 ### 4. Search a pool
 
-Click on "Select a pool", on the right, at website [https://github.com/XDagger/xdag/wiki/Mineable-Pool-List](https://github.com/XDagger/xdag/wiki/Mineable-Pool-List)
+Click on "Select a pool", on the right, at website [https://xdag.io/pools](https://xdag.io/pools)
 
 ### 5. Run
 For example: the miner with 2 CPU mining threads, in daemon mode, connected to the pool put.xdag.server.here:13654
 
-        $ ./xdag -p insert_here_pool_address
+        $ ./xdag insert_here_pool_address
         Enter random characters: [enter]
         
 
@@ -251,7 +252,7 @@ For example: the miner with 2 CPU mining threads, in daemon mode, connected to t
 
 		Put your wallet.dat, dnet_key.dat and storage folder in this folder.
 		Then run below command
-		$./xdag -p insert_here_pool_address
+		$./xdag insert_here_pool_address
 
 ### 7. See if you are connected to the pool
 
