@@ -10,7 +10,7 @@
 |6|139.99.124.100:13655 |Edward|Explorer|http://xdagscan.com/|
 |7|139.99.124.23:13655|Laywon|Pool|http://139.99.124.23/stats.txt|8192:8192:512:0.00:10.00:5.00:1.00|
 |8|142.44.143.234:888|RamsesIII|Pool|http://xdag.pool.ga/|
-|9|148.251.139.197:16800|HacktionMan <br> asdSd1n23ffd|Pool|https://xdag.poolaroid.com/|
+|9|
 |10|148.251.189.108:13655|Laywon|Pool|http://148.251.189.108/stats.txt|4096:0.00:0.00:0.00:10240:0.00|
 |11|172.105.216.53:3356|Khaak|Pool|http://172.105.216.53/|4096:1.00:6.00:8.00:1024:2.00|
 |12|175.155.35.5:19999|ncgege|Pool|http://xdag.xdpool.com/stats.txt|
