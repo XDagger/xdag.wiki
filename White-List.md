@@ -18,7 +18,7 @@
 |14|83.219.150.219:16775|devalex|Pool|http://xd.frostypool.com/stats.txt|2100:1600:2100:1:0:0:0|
 |15|45.76.37.252:13654|Gribbly |Pool|https://eu.xdag.signal2noi.se/|
 |16|61.164.253.178:13655|Carfield|Pool|http://xdag.in:8080/|
-|17|95.216.36.234:16775|Filipo|Pool|http://xdagpool.org|
+|17|95.216.36.234:16775|Filipo|Pool|http://xdag.org|
 |18|172.94.63.18:9797|Lukas|Pool|http://pool.xdagger.ml|
 |19|144.217.73.135:13655|Water Bro|Pool|http://139.99.120.77/stats.txt|
 |20|104.40.243.113:31337|Zyzakus|Pool|https://xdagger.yourspool.com/|8192:1024:1024:1.00:0.00:98.00:1.00|
