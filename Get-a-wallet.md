@@ -234,9 +234,9 @@ Then run below command
 
 ### 1. Install dependencies
 
-	$ sudo dnf install git gcc openssl-devel
+	$ sudo dnf install git gcc openssl-devel libgmp3-dev
 	   or
-	$ sudo apt-get install git gcc libssl-dev
+	$ sudo apt-get install git gcc libssl-dev libgmp3-dev
 
 ### 2. Clone from the git repository
 
