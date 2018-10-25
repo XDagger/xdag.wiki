@@ -280,7 +280,7 @@ curl -X POST --data '{"method":"xdag_get_transactions", "params":[{"address":"AD
 Do transaction to specified address.
 
 #### Parameter  
-1. ```[{"amount":"AMOUNT", "address":"TO ADDRESS"}]```
+1. ```[{"amount":"AMOUNT", "address":"TO ADDRESS", "remark":"REMARK"}]```
 
 #### Returns  
 ```[{"block":"TRANSACTION BLOCK ADDRESS"}]```
@@ -288,7 +288,7 @@ Do transaction to specified address.
 #### Example  
 ```
 // Request
-curl -X POST --data '{"method":"xdag_do_xfer", "params":[{"amount":"0.1", "address":"FQglVQtb60vQv2DOWEUL7yh3smtj7g1s"}], "id":1}'
+curl -X POST --data '{"method":"xdag_do_xfer", "params":[{"amount":"0.1", "address":"FQglVQtb60vQv2DOWEUL7yh3smtj7g1s", "remark":"REMARK"}], "id":1}'
 
 // Result
 {
