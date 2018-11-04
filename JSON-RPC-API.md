@@ -6,14 +6,14 @@
 
 XDAG provides experimental HTTP JSON-RPC for other trusted application to interact with xdag node.
 
-
-_***Only accept http request from local node. Trusted white list will be in next version.**_
-
 ## Curl Examples Explained
 
 The curl options below might return a response where the node complains about the content type, this is because the --data option sets the content type to application/x-www-form-urlencoded . If your node does complain, manually set the header by placing -H "Content-Type: application/json" at the start of the call.
 
-The examples also do not include the URL/IP & port combination which must be the last argument given to curl e.x. 127.0.0.1:7677
+The examples also do not include the URL/IP & port combination which must be the last argument given to curl e.x. 127.0.0.1:7667
+
+## Other Examples
+* [JSON-RPC Examples](https://github.com/XDagger/xdag/wiki/JSON-RPC-Examples)  
 
 ## JSON-RPC methods
 * [xdag_version](#xdag_version) 
