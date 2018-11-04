@@ -4,6 +4,7 @@
 * [Get a wallet](https://github.com/XDagger/xdag/wiki/Get-a-wallet)
 * [How To Contribute](https://github.com/XDagger/xdag/wiki/How-To-Contribute)
 * [JSON RPC API](https://github.com/XDagger/xdag/wiki/JSON-RPC-API)
+* [JSON RPC Examples](https://github.com/XDagger/xdag/wiki/JSON-RPC-Examples)
 * [White List](https://github.com/XDagger/xdag/wiki/White-List)
 * [Mineable Pool List](https://github.com/XDagger/xdag/wiki/Mineable-Pool-List)
 * [XDAG commented repository](https://github.com/XDagger/xdag/wiki/The-xdag-commented-repository)
