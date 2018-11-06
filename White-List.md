@@ -1,4 +1,4 @@
-## White-list for all pools accept by community.  
+## White-list for all pools accept by the community.  
 
 
 | 1 | IP | Owner | Purpose | Frontend/stats | Pool CFG |
@@ -22,7 +22,7 @@
 |18|172.94.63.18:9797|Lukas|Pool|http://pool.xdagger.ml|
 |19|144.217.73.135:13655|Water Bro|Pool|http://139.99.120.77/stats.txt|
 |20|104.40.243.113:31337|Zyzakus|Pool|https://xdagger.yourspool.com/|8192:1024:1024:1.00:0.00:98.00:1.00|
-|21|52.69.99.30:13655|Frozen|Pool|http://xdag.us/index.html|
+|21|52.69.99.30:13655|Frozen|Pool|http://xdag.us/index.html|4096:2000:450:2.00:10.00:10.00:5.00|
 |22|124.161.87.210:13655|ncgege|Pool|http://stats2.xdpool.com/stats/stats.txt|
 |23|139.99.124.162:16775|Alex|Pool|http://xdag.coolmine.top/|
 |24|52.83.132.76:13655|Wiki|Pool|http://52.83.132.76:8889/stats.txt|
@@ -95,7 +95,7 @@ In your email request, please include this list and fill out everything.
    1. Pool frontend link (optional):  
 5. Pool owner: (Discord username is better for communication.)  
 
-You will receive invitation to join Discord from pool@xdag.io.  
+You will receive an invitation to join Discord from pool@xdag.io.  
 
 ***
 
@@ -129,7 +129,7 @@ You will receive invitation to join Discord from pool@xdag.io.
 ***
 
 ### Tips:  
-* Please use UTC time and sync time on pool server with nearest source from http://www.pool.ntp.org/  
+* Please use UTC time and sync time on pool server with the nearest source from http://www.pool.ntp.org/  
 `ntpupdate -s servername`  
 
 * Please use `cat /proc/cpuinfo` to get CPU info.  
