@@ -8,7 +8,7 @@
 ***
 Website: http://pool.xdag.us  
 Location: Japan  
-Pool: fee:0% - block:10% - direct:5% - donate:1%   
+Pool: fee:2% - block:10% - direct:10% - donate:5%   
 Mining port: **pool.xdag.us:13654**  
 Owner: Frozen  
 
