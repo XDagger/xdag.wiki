@@ -140,7 +140,7 @@ Todo
 
 ## <a name="testnet-setup"></a> Set up test network environment
 
-- Build
+- Build  
         Build your own version.  
 
 - Setup internal testnet  
