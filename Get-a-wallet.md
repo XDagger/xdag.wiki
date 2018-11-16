@@ -1,7 +1,8 @@
 # XDAG Wallets how-to
 
 <details>
-<summary>2018/09/13 Updated</summary>
+<summary>2018/11/16 Updated</summary>
+2018/09/13 Updated<br>
 2018/05/29 Updated<br>
 2018/4/11 Updated<br>
 2018/4/5 Published<br>
@@ -25,15 +26,15 @@ Quick links:
 
 Type | Link
 |------------|--------------
-64bit | https://github.com/XDagger/xdag/files/1835207/XDag.x64.zip
-32bit | https://github.com/XDagger/xdag/files/1835208/XDag.x86.zip
+64bit | https://github.com/XDagger/xdag/files/2586909/XDag.x64.zip
+32bit | https://github.com/XDagger/xdag/files/2586912/XDag.x86.zip
 
 Download the **Source** if you want to build the software using MS Visual Studio.
 
 Type | Link
 |------------|--------------
-zip | https://github.com/XDagger/xdag/archive/0.2.1.zip
-tar.gz | https://github.com/XDagger/xdag/archive/0.2.1.tar.gz
+zip | https://github.com/XDagger/xdag/archive/0.3.0.zip
+tar.gz | https://github.com/XDagger/xdag/archive/0.3.0.tar.gz
 
 You can also find the latest releases [here.](https://github.com/XDagger/xdag/releases)
 
@@ -87,15 +88,15 @@ Now your wallet is running. You can see your address showed in the corresponding
 
 Type | Link
 |------------|--------------
-64bit | https://github.com/XDagger/xdag/files/1835207/XDag.x64.zip
-32bit | https://github.com/XDagger/xdag/files/1835208/XDag.x86.zip
+64bit | https://github.com/XDagger/xdag/files/2586909/XDag.x64.zip
+32bit | https://github.com/XDagger/xdag/files/2586912/XDag.x86.zip
 
 Download the **Source** if you want to build the software using MS Visual Studio.
 
 Type | Link
 |------------|--------------
-zip | https://github.com/XDagger/xdag/archive/0.2.1.zip
-tar.gz | https://github.com/XDagger/xdag/archive/0.2.1.tar.gz
+zip | https://github.com/XDagger/xdag/archive/0.3.0.zip
+tar.gz | https://github.com/XDagger/xdag/archive/0.3.0.tar.gz
 
 You can also find the latest releases [here.](https://github.com/XDagger/xdag/releases)
 
