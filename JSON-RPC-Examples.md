@@ -3,7 +3,7 @@
 ## Python
 
 ```
-import request
+import requests
 import json
 
 url = 'http://127.0.0.1:7667' # The RPC server url
