@@ -208,15 +208,7 @@ Return the block information.
 
 #### Returns
 ```
-[
-  {
-    "address": "BLOCK ADDRESS",
-    "amount": "BLOCK AMOUNT",
-    "flags": "BLOCK FLAGS",
-    "state": "BLOCK STATE",
-    "timestamp": "2018-06-03 03:36:33.866 UTC"
-  }
-]
+[{"address":"ADDRESS","amount":"AMOUNT","flags":"BLOCK FLAGS","state":"BLOCK STATE","remark":"TRANSACTION REMARK","timestamp":"UTC TIMESTAMP","transactions":[{"address":"ADDRESS","amount":"AMOUNT","direction":"DIRECTION"}]}]
 ```
 
 #### Example  
