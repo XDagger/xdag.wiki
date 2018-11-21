@@ -226,17 +226,20 @@ curl -X POST --data '{"method":"xdag_get_block_info", "params":["ADDRESS"], "id"
 
 // Result
 {
-  "result": [
-    {
-      "address": "BLOCK ADDRESS",
-      "amount": "BLOCK AMOUNT",
-      "flags": "BLOCK FLAGS",
-      "state": "BLOCK STATE",
-      "timestamp": "2018-06-03 03:36:33.866 UTC"
-    }
-  ],
-  "error": null,
-  "id": 1
+	"result": [{
+		"address": "BLOCK ADDRESS",
+		"amount": "BLOCK AMOUNT",
+		"flags": "BLOCK FLAGS",
+		"state": "BLOCK STATE",
+		"remark": "TRANSACTION REMARK",
+		"timestamp": "2018-06-03 03:36:33.866 UTC",
+		"transactions": [{ 
+			"address": "ADDRESS",
+			"amount": "10.111111",
+			"direction": "input",
+		}]
+	}],
+	"id": 1
 }
 
 ```
@@ -270,7 +273,6 @@ curl -X POST --data '{"method":"xdag_get_transactions", "params":[{"address":"AD
  			"remark": "TRANSACTION REMARK"
 		}]
 	},
-	"error" : null, 
 	"id" : 1
 }
 
