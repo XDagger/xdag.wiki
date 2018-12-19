@@ -74,6 +74,8 @@
         $ make
         $ cd ../client
 
+    PS:if happened  -bash: autoreconf: command not found, you should install autoconf,automake tools:
+    sudo apt-get install autoconf automake libtool
 
 ## <a name="usage-gui"></a> Usage (Windows GUI)
 
