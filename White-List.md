@@ -52,6 +52,8 @@
 |48|192.99.147.126:16775|Kbs1|Pool|http://ca1.xdag.org||
 |49|192.99.147.126:17775|Kbs1|Pool|http://ca2.xdag.org||
 |50|92.223.67.30:13655|WaterBro|Pool|92.223.67.30/stats.txt||
+|51|103.206.123.139:1654|Franck2018|Pool|||
+
 ***
 
 ### POOL OWNERS' AGREEMENT
