@@ -25,7 +25,7 @@
 |21|52.69.99.30:13655|Frozen|Pool|http://xdag.us/index.html|4096:2000:450:2.00:10.00:10.00:5.00|
 |22|124.161.87.210:13655|ncgege|Pool|http://stats2.xdpool.com/stats/stats.txt|
 |23|139.99.124.162:16775|Alex|Pool|http://xdag.coolmine.top/|
-|24|52.83.132.76:13655|Wiki|Pool|http://52.83.132.76:8889/stats.txt|
+|24|67.229.161.178:13655|Wiki|Pool|http://67.229.161.178:8889/stats.txt|
 |25|54.39.28.77:13654|James-Lu|Pool|http://xdagcn.com|
 |26|52.83.192.224:13655|Laocui|Pool|http://52.83.192.224:888/stats.txt|4096:1:1:1:250:1|
 |27|47.104.147.94:13655|Cbeat|Pool|http://47.104.147.94/stats.txt|4096:1:1:1:250:1|
