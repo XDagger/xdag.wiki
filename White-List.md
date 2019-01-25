@@ -19,10 +19,10 @@
 |15|45.76.37.252:13654|Gribbly |Pool|https://eu.xdag.signal2noi.se/|
 |16|61.164.253.178:13655|Carfield|Pool|http://xdag.in:8080/|
 |17|95.216.36.234:16775|Filipo|Pool|http://xdag.org|
-|18|172.94.63.18:9797|Lukas|Pool|http://pool.xdagger.ml|
+|18|
 |19|144.217.73.135:13655|Water Bro|Pool|http://139.99.120.77/stats.txt|
-|20|104.40.243.113:31337|Zyzakus|Pool|https://xdagger.yourspool.com/|8192:1024:1024:1.00:0.00:98.00:1.00|
-|21|52.69.99.30:13655|Frozen|Pool|http://xdag.us/index.html|4096:2000:450:2.00:10.00:10.00:5.00|
+|20|
+|21|
 |22|124.161.87.210:13655|ncgege|Pool|http://stats2.xdpool.com/stats/stats.txt|
 |23|139.99.124.162:16775|Alex|Pool|http://xdag.coolmine.top/|
 |24|67.229.161.178:13655|Wiki|Pool|http://67.229.161.178:8889/stats.txt|
@@ -37,7 +37,7 @@
 |33|47.100.202.206:56600|Hellotony|Pool|http://47.100.202.206/|30000:1:1:1:5000:1|
 |34|47.100.254.68:13654|Fire5678|Pool|http://xdag.666pool.cn/|20000:2000:450:1:1:1:1
 |35|144.202.120.160:13655|Gavin|Explorer|http://explorer.xdag.kim/|4096:1:1:1:250:1|
-|36|59.110.170.149:13655|Edson|Pool|http://59.110.170.149:8000/stats.txt|8192:200:60:1:1:1:1|
+|36|
 |37|98.126.204.50:13655|Darkmoon|Pool|http://xdag.dapool.co/|8192:2000:2000:1:1:1:1|
 |38|195.201.169.202:16775|Bitopia|Pool|http://xdag.jeepool.com/|20000:2000:450:1:1:1:1|
 |39|119.28.37.154:16775|w e|Pool|http://119.28.37.154/status|8192:2000:1000:2.00:0.00:0.00:1.00|
@@ -48,7 +48,7 @@
 |44|217.182.192.140:13655|amwsffgu|Pool|http://xdagpooler.org/|20000:8192:8192:1:0:0:2|
 |45|5.189.132.84:16775|Nobody|Pool|http://bmwpool.com/|20000:8192:8192:1:4:8:1|
 |46|88.99.213.241:16775|AnotherMe|Pool|http://88.99.213.241/stats.txt|20000:1:0:0:4096:1|
-|47|111.231.212.158:16775|Bagger|Pool|http://111.231.212.158/stats.txt|8192:2000:450:2:0:0:1|
+|47|
 |48|192.99.147.126:16775|Kbs1|Pool|http://ca1.xdag.org||
 |49|192.99.147.126:17775|Kbs1|Pool|http://ca2.xdag.org||
 |50|92.223.67.30:13655|WaterBro|Pool|92.223.67.30/stats.txt||
