@@ -17,7 +17,7 @@
 |13|124.161.87.210:13655|ncgege|Pool|http://stats2.xdpool.com/stats/stats.txt|
 |14|83.219.150.219:16775|devalex|Pool|http://xd.frostypool.com/stats.txt|2100:1600:2100:1:0:0:0|
 |15|139.99.124.162:16775|devalex|Pool|http://xdag.coolmine.top/|
-|16|151.80.36.21:13655|Wiki|Pool|http://67.229.161.178:8889/stats.txt|
+|16|151.80.36.21:13655|Wiki|Pool|http://151.80.36.21:8888/stats.txt|
 |17|
 |18|
 |19|
