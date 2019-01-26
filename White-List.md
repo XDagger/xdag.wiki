@@ -18,7 +18,7 @@
 |14|83.219.150.219:16775|devalex|Pool|http://xd.frostypool.com/stats.txt|2100:1600:2100:1:0:0:0|
 |15|139.99.124.162:16775|devalex|Pool|http://xdag.coolmine.top/|
 |16|151.80.36.21:13655|Wiki|Pool|http://151.80.36.21:8888/stats.txt|
-|17|
+|17|47.96.250.165:12354|Lolo|Pool|http://47.96.250.165:8081/stats.txt|4096:512:512:1:1:1:1
 |18|
 |19|
 |20|
@@ -36,7 +36,7 @@
 |32|217.182.192.140:13655|amwsffgu|Pool|http://xdagpooler.org/|20000:8192:8192:1:0:0:2|
 |33|144.217.73.135:13655|Water Bro|Pool|http://139.99.120.77/stats.txt|
 |34|109.196.45.218:3355|AnotherYou|Pool |http://corpopool.com/|
-|35|172.105.216.53:3356|Khaak|Pool|http://172.105.216.53/|4096:1.00:6.00:8.00:1024:2.00|
+|35|
 |36|144.202.120.160:13655|Gavin|Explorer|http://explorer.xdag.kim/|4096:1:1:1:250:1|
 |37|54.39.28.77:13654|James-Lu|Pool|http://xdagcn.com|
 |38|61.164.253.178:13655|Carfield|Pool|http://xdag.in:8080/|
