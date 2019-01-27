@@ -10,8 +10,8 @@
 |6|195.201.168.17:17775|Kbs1|Pool|https://xdagpool.com/|
 |7|195.201.168.17:16775|Kbs1|Explorer|https://explorer.xdag.io/|
 |8|142.44.143.234:888|RamsesIII|Pool|http://xdag.pool.ga/|
-|9|139.99.124.100:13655 |Edward|Explorer|http://xdagscan.com/|
-|10|139.99.120.77:13655|Edward|Pool|http://139.99.120.77/stats.txt|
+|9|37.187.27.30:13655 |Edward|Explorer|http://xdagscan.com/|
+|10|51.75.145.181:13655|Edward|Pool|http://51.75.145.181/stats.txt|
 |11|95.216.36.234:16775|Sofar|Pool|http://xdag.org|
 |12|175.155.35.5:19999|ncgege|Pool|http://xdag.xdpool.com/stats.txt|
 |13|124.161.87.210:13655|ncgege|Pool|http://stats2.xdpool.com/stats/stats.txt|
@@ -36,7 +36,7 @@
 |32|217.182.192.140:13655|amwsffgu|Pool|http://xdagpooler.org/|20000:8192:8192:1:0:0:2|
 |33|144.217.73.135:13655|Water Bro|Pool|http://139.99.120.77/stats.txt|
 |34|109.196.45.218:3355|AnotherYou|Pool |http://corpopool.com/|
-|35|
+|35|47.100.202.206:56600|Hellotony|Pool|http://47.100.202.206/|30000:1:1:1:5000:1|
 |36|144.202.120.160:13655|Gavin|Explorer|http://explorer.xdag.kim/|4096:1:1:1:250:1|
 |37|54.39.28.77:13654|James-Lu|Pool|http://xdagcn.com|
 |38|61.164.253.178:13655|Carfield|Pool|http://xdag.in:8080/|
@@ -46,7 +46,7 @@
 |42|52.71.124.24:18888|BravoJason|Pool|http://52.71.124.24/stats.txt|20000:400:400:0.5:1:1:1|
 |43|188.214.130.18:16775|Foodtrust|Pool|http://xdagme.com/|
 |44|124.160.119.90:13655|Huopool|Pool|http://xdag.huopool.com|8192:2000:450:1:1:1:1|
-|45|47.100.202.206:56600|Hellotony|Pool|http://47.100.202.206/|30000:1:1:1:5000:1|
+
 
 
 ***
