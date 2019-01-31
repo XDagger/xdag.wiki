@@ -3,7 +3,7 @@
 
 | 1 | IP | Owner | Purpose | Frontend/stats | Pool CFG |
 |:-:|:-|:-:|:-:|:-| :-|
-|2|192.99.147.126:16775|Kbs1|Pool|http://ca1.xdag.org||
+|2|51.38.181.199:16775|w e|Pool|http://51.38.181.199/stats.txt
 |3|136.243.55.153:16775|Kbs1|Explorer|http://explorer.xdag.io|
 |4|136.243.55.153:17775|Kbs1|Pool|http://xdagpool.com|
 |5|192.99.147.126:17775|Kbs1|Pool|http://ca2.xdag.org||
@@ -19,7 +19,7 @@
 |15|139.99.124.162:16775|devalex|Pool|http://xdag.coolmine.top/|
 |16|151.80.36.21:13655|Wiki|Pool|http://151.80.36.21:8888/stats.txt|
 |17|47.96.250.165:12354|Lolo|Pool|http://47.96.250.165:8081/stats.txt|4096:512:512:1:1:1:1
-|18|51.38.181.199:16775|w e|Pool|http://51.38.181.199/stats.txt
+|18|
 |19|
 |20|
 |21|
