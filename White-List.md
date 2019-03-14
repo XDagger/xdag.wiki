@@ -3,49 +3,46 @@
 
 | 1 | IP | Owner | Purpose | Frontend/stats | Pool CFG |
 |:-:|:-|:-:|:-:|:-| :-|
-|2|51.38.181.199:16775|w e|Pool|http://51.38.181.199/stats.txt
-|3|51.75.145.181:13655|Edward|Pool|http://51.75.145.181/stats.txt|
-|4|37.187.27.30:13655 |Edward|Explorer|http://xdagscan.com/|
+|2|37.187.27.30:13655 |Edward|Explorer|http://xdagscan.com/|
+|3|51.38.181.199:16775|w e|Pool|http://51.38.181.199/stats.txt
+|4|51.75.145.181:13655|Edward|Pool|http://51.75.145.181/stats.txt|
 |5|125.77.30.211:13655|amwsffgu|Pool|http://xdagpooler.org/|20000:8192:8192:1:0:0:2|
 |6|151.80.36.21:13655|Wiki|Pool|http://151.80.36.21:8888/stats.txt|
 |7|
 |8|
 |9|37.187.27.30:13655 |Edward|Explorer|http://xdagscan.com/|
-|10|136.243.55.153:17775|Kbs1|Pool|http://xdagpool.com|
-|11|95.216.36.234:16775|Sofar|Pool|http://xdag.org|
-|12|175.155.35.5:19999|ncgege|Pool|http://xdag.xdpool.com/stats.txt|
+|10|47.96.250.165:12354|Lolo|Pool|http://47.96.250.165:8081/stats.txt|4096:512:512:1:1:1:1
+|11|83.219.150.219:16775|devalex|Pool|http://xd.frostypool.com/stats.txt|2100:1600:2100:1:0:0:0|
+|12|95.216.36.234:16775|Sofar|Pool|http://xdag.org|
 |13|124.161.87.210:13655|ncgege|Pool|http://stats2.xdpool.com/stats/stats.txt|
-|14|83.219.150.219:16775|devalex|Pool|http://xd.frostypool.com/stats.txt|2100:1600:2100:1:0:0:0|
-|15|139.99.124.162:16775|devalex|Pool|http://xdag.coolmine.top/|
-|16|142.44.143.234:888|RamsesIII|Pool|http://xdag.pool.ga/|
-|17|47.96.250.165:12354|Lolo|Pool|http://47.96.250.165:8081/stats.txt|4096:512:512:1:1:1:1
-|18|195.201.168.17:17775|Kbs1|Pool|https://xdagpool.com/|
-|19|136.243.55.153:16775|Kbs1|Explorer|http://explorer.xdag.io|
-|20|192.99.147.126:17775|Kbs1|Pool|http://ca2.xdag.org||
-|21|195.201.168.17:16775|Kbs1|Explorer|https://explorer.xdag.io/|
+|14|136.243.55.153:16775|Kbs1|Explorer|http://explorer.xdag.io|
+|15|136.243.55.153:17775|Kbs1|Pool|http://xdagpool.com|
+|16|139.99.124.162:16775|devalex|Pool|http://xdag.coolmine.top/|
+|17|142.44.143.234:888|RamsesIII|Pool|http://xdag.pool.ga/|
+|18|175.155.35.5:19999|ncgege|Pool|http://xdag.xdpool.com/stats.txt|
+|19|192.99.147.126:17775|Kbs1|Pool|http://ca2.xdag.org||
+|20|195.201.168.17:16775|Kbs1|Explorer|https://explorer.xdag.io/|
+|21|195.201.168.17:17775|Kbs1|Pool|https://xdagpool.com/|
 |22|
 |23|
 |24|
 |25|
-|26|
-|27|103.206.123.139:1654|Franck2018|Pool|||
-|28|92.223.67.30:13655|WaterBro|Pool|92.223.67.30/stats.txt||
-|29|139.99.124.23:13655|Laywon|Pool|http://139.99.124.23/stats.txt|8192:8192:512:0.00:10.00:5.00:1.00|
-|30|88.99.213.241:16775|AnotherMe|Pool|http://88.99.213.241/stats.txt|20000:1:0:0:4096:1|
-|31|5.189.132.84:16775|Nobody|Pool|http://bmwpool.com/|20000:8192:8192:1:4:8:1|
+|26|5.189.132.84:16775|Nobody|Pool|http://bmwpool.com/|20000:8192:8192:1:4:8:1|
+|27|61.164.253.178:13655|Carfield|Pool|http://xdag.in:8080/|
+|28|88.99.213.241:16775|AnotherMe|Pool|http://88.99.213.241/stats.txt|20000:1:0:0:4096:1|
+|29|92.223.67.30:13655|WaterBro|Pool|92.223.67.30/stats.txt||
+|30|103.206.123.139:1654|Franck2018|Pool|||
+|31|109.196.45.218:3355|AnotherYou|Pool |http://corpopool.com/|
 |32|124.160.119.90:13655|Huopool|Pool|http://xdag.huopool.com|8192:2000:450:1:1:1:1|
-|33|144.217.73.135:13655|Water Bro|Pool|http://139.99.120.77/stats.txt|
-|34|109.196.45.218:3355|AnotherYou|Pool |http://corpopool.com/|
+|33|139.99.124.23:13655|Laywon|Pool|http://139.99.124.23/stats.txt|8192:8192:512:0.00:10.00:5.00:1.00|
+|34|144.217.73.135:13655|Water Bro|Pool|http://139.99.120.77/stats.txt|
 |35|148.251.189.108:13655|Laywon|Pool|http://148.251.189.108/stats.txt|4096:0.00:0.00:0.00:10240:0.00|
-|36|61.164.253.178:13655|Carfield|Pool|http://xdag.in:8080/|
+|36|
 |37|
 |38|
 |39|
 |40|
-|41|
-|42|
-|43|
-|44|
+
 
 
 
