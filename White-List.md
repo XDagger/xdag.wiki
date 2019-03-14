@@ -18,7 +18,7 @@
 |14|136.243.55.153:16775|Kbs1|Explorer|http://explorer.xdag.io|
 |15|136.243.55.153:17775|Kbs1|Pool|http://xdagpool.com|
 |16|139.99.124.162:16775|devalex|Pool|http://xdag.coolmine.top/|
-|17|142.44.143.234:888|RamsesIII|Pool|http://xdag.pool.ga/|
+|17|172.94.63.25:25000|RamsesIII|Pool|http://xdag.pool.ga/|
 |18|175.155.35.5:19999|ncgege|Pool|http://xdag.xdpool.com/stats.txt|
 |19|192.99.147.126:17775|Kbs1|Pool|http://ca2.xdag.org||
 |20|195.201.168.17:16775|Kbs1|Explorer|https://explorer.xdag.io/|
