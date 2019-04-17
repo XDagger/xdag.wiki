@@ -44,6 +44,12 @@
         $ make
         $ cd ../client
 
+    With cmake
+
+        $ mkdir build
+        $ cd build
+        $ cmake .. -DBUILD_TAG=mac
+        $ make
 
 ### Building from source for Linux
 
