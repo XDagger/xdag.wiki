@@ -11,15 +11,15 @@
 |7|
 |8|
 |9|37.187.27.30:13655 |Edward|Explorer|http://xdagscan.com/|
-|10|47.96.250.165:12354|Lolo|Pool|http://47.96.250.165:8081/stats.txt|4096:512:512:1:1:1:1
-|11|83.219.150.219:16775|devalex|Pool|http://xd.frostypool.com/stats.txt|2100:1600:2100:1:0:0:0|
-|12|95.216.36.234:16775|Sofar|Pool|http://xdag.org|
+|10|
+|11|
+|12|
 |13|124.161.87.210:13655|ncgege|Pool|http://stats2.xdpool.com/stats/stats.txt|
 |14|136.243.55.153:16775|Kbs1|Explorer|http://explorer.xdag.io|
 |15|136.243.55.153:17775|Kbs1|Pool|http://xdagpool.com|
 |16|139.99.124.162:16775|devalex|Pool|http://xdag.coolmine.top/|
 |17|172.94.63.25:25000|RamsesIII|Pool|http://xdag.pool.ga/|
-|18|175.155.35.5:19999|ncgege|Pool|http://xdag.xdpool.com/stats.txt|
+|18|
 |19|192.99.147.126:17775|Kbs1|Pool|http://ca2.xdag.org||
 |20|195.201.168.17:16775|Kbs1|Explorer|https://explorer.xdag.io/|
 |21|195.201.168.17:17775|Kbs1|Pool|https://xdagpool.com/|
@@ -27,7 +27,7 @@
 |23|
 |24|
 |25|
-|26|5.189.132.84:16775|Nobody|Pool|http://bmwpool.com/|20000:8192:8192:1:4:8:1|
+|26|
 |27|61.164.253.178:13655|Carfield|Pool|http://xdag.in:8080/|
 |28|88.99.213.241:16775|AnotherMe|Pool|http://88.99.213.241/stats.txt|20000:1:0:0:4096:1|
 |29|92.223.67.30:13655|WaterBro|Pool|92.223.67.30/stats.txt||
