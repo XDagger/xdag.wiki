@@ -5,7 +5,7 @@
 |:-:|:-|:-:|:-:|:-| :-|
 |2|37.187.27.30:13655 |Edward|Explorer|http://xdagscan.com/|
 |3|51.38.181.199:16775|w e|Pool|http://51.38.181.199/stats.txt
-|4|51.75.145.181:13655|Edward|Pool|http://51.75.145.181/stats.txt|
+|4|136.243.57.79:13655|Edward|Pool|http://136.243.57.79/stats.txt|
 |5|125.77.30.211:13655|amwsffgu|Pool|http://xdagpooler.org/|20000:8192:8192:1:0:0:2|
 |6|151.80.36.21:13655|Wiki|Pool|http://151.80.36.21:8888/stats.txt|
 |7|88.99.213.241:16775|AnotherMe|Pool|http://88.99.213.241/stats.txt|20000:1:0:0:4096:1|
