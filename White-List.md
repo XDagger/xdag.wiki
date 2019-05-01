@@ -20,7 +20,7 @@
 |16|139.99.124.162:16775|devalex|Pool|http://xdag.coolmine.top/|
 |17|172.94.63.25:25000|RamsesIII|Pool|http://xdag.pool.ga/|
 |18|103.206.123.139:1654|Franck2018|Pool|||
-|19|
+|19|18.223.185.156:13654|Slogen|explorer|4096:128:128:1:5:5:1|
 |20|
 |21|
 |22|
