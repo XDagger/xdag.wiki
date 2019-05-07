@@ -55,11 +55,11 @@
 
 * Install dependencies
 
-        fedora $ sudo dnf install git gcc openssl-devel libgmp-dev
+        fedora $ sudo dnf install git gcc openssl-devel libgmp-dev libtool
 
     or
 
-        debian $ sudo apt-get install git gcc libssl-dev libgmp-dev
+        debian $ sudo apt-get install git gcc libssl-dev libgmp-dev libtool
 
 * Clone from the git repository
 
