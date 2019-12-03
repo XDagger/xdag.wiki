@@ -22,8 +22,6 @@
 * Install dependencies
 
         $ brew install openssl
-        $ ln -s /usr/local/opt/openssl/include/openssl /usr/local/include
-        $ ln -s /usr/local/opt/openssl/lib/libssl.1.0.0.dylib /usr/local/lib/
     
 * Clone from the git repository
 
