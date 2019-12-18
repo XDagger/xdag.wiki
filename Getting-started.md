@@ -59,6 +59,7 @@
 
         debian $ sudo apt-get install git gcc libssl-dev libgmp-dev libtool
 
+** Attention: please use gcc 4.9+ **
 * Clone from the git repository
 
         $ git clone https://github.com/XDagger/xdag
