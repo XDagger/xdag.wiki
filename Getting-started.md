@@ -21,7 +21,7 @@
 
 * Install dependencies
 
-        $ brew install openssl
+        $ brew install openssl libtool gmp
     
 * Clone from the git repository
 
