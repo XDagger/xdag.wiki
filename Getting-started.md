@@ -155,3 +155,21 @@ Todo
         3. Launch your hosts with `-t -disable-refresh` options.  
         4. Launch your miner/wallet with `-t` option.  
         5. Currently only command line miner/wallet able to join testnet.  
+
+
+## <a name="faq"></a> FAQ
+
+Q1: Cannot make xdag successfully due to secp256k1 errors on Ubuntu 18.x   
+A1: Please run following commands.
+```
+cd secp256k1
+./autogen.sh
+./configure
+
+cd ..
+cd automake
+autoreconf -if
+./configure
+make
+```
+The detail issue is described in [https://github.com/XDagger/xdag/issues/514](https://github.com/XDagger/xdag/issues/514)
