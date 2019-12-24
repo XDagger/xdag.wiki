@@ -21,7 +21,7 @@
 
 * Install dependencies
 
-        $ brew install openssl libtool gmp
+        $ brew install openssl libtool gmp autoconf
     
 * Clone from the git repository
 
@@ -53,12 +53,12 @@
 
 * Install dependencies
 
-        fedora $ sudo dnf install git gcc openssl-devel libgmp-dev libtool
+        fedora $ sudo dnf install git gcc openssl-devel libgmp-dev libtool autoconf
 
     or
 
-        debian $ sudo apt-get install git gcc libssl-dev libgmp-dev libtool
-
+        debian $ sudo apt-get install git gcc libssl-dev libgmp-dev libtool autoconf
+ 
 ** Attention: please use gcc 4.9+ **
 * Clone from the git repository
 
