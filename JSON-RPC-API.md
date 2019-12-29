@@ -273,7 +273,7 @@ curl -X POST --data '{"method":"xdag_get_transactions", "params":[{"address":"AD
 ```
 
 ### xdag_do_xfer  
-Do transaction to specified address.
+Do transaction to specified address. **Currently xdag_do_xfer is disabled by default, and can be enabled by pool owner through XDAG command line**
 
 #### Parameter  
 1. ```[{"amount":"AMOUNT", "address":"TO ADDRESS", "remark":"REMARK"}]```
