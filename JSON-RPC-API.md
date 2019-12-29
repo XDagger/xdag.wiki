@@ -223,6 +223,8 @@ curl -X POST --data '{"method":"xdag_get_block_info", "params":["ADDRESS"], "id"
 		"amount": "BLOCK AMOUNT",
 		"flags": "BLOCK FLAGS",
 		"state": "BLOCK STATE",
+		"file pos": "POSITION OF BLOCK IN STORAGE FILE",
+		"file": "PATH OF THE RELATED STORAGE FILE",
 		"remark": "TRANSACTION REMARK",
 		"timestamp": "2018-06-03 03:36:33.866 UTC",
 		"transactions": [{ 
