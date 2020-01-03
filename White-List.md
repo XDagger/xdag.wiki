@@ -4,24 +4,24 @@
 | 1 | IP | Owner | Purpose | Frontend/stats | Pool CFG |
 |:-:|:-|:-:|:-:|:-| :-|
 |2|37.187.27.30:13655 |Edward|Explorer|http://xdagscan.com/|
-|3|51.38.181.199:16775|w e|Pool|http://51.38.181.199/stats.txt
+|3|195.201.168.17:16775|Kbs1|Explorer|https://explorer.xdag.io/|
 |4|136.243.57.79:13655|Edward|Pool|http://136.243.57.79/stats.txt|
-|5|125.77.30.211:13655|amwsffgu|Pool|http://xdagpooler.org/|20000:8192:8192:1:0:0:2|
-|6|151.80.36.21:13655|Wiki|Pool|http://151.80.36.21:8888/stats.txt|
-|7|88.99.213.241:16775|AnotherMe|Pool|http://88.99.213.241/stats.txt|20000:1:0:0:4096:1|
-|8|139.99.124.23:13655|Laywon|Pool|http://139.99.124.23/stats.txt|8192:8192:512:0.00:10.00:5.00:1.00|
-|9|37.187.27.30:13655 |Edward|Explorer|http://xdagscan.com/|
-|10|195.201.168.17:17775|Kbs1|Pool|https://xdagpool.com/|
-|11|192.99.147.126:17775|Kbs1|Pool|http://ca2.xdag.org||
-|12|195.201.168.17:16775|Kbs1|Explorer|https://explorer.xdag.io/|
-|13|124.161.87.210:13655|ncgege|Pool|http://stats2.xdpool.com/stats/stats.txt|
-|14|136.243.55.153:16775|Kbs1|Explorer|http://explorer.xdag.io|
-|15|136.243.55.153:17775|Kbs1|Pool|http://xdagpool.com|
-|16|139.99.124.162:16775|devalex|Pool|http://xdag.coolmine.top/|
-|17|172.94.63.25:25000|RamsesIII|Pool|http://xdag.pool.ga/|
-|18|103.206.123.139:1654|Franck2018|Pool|||
-|19|18.223.185.156:13654|Slogen|explorer|4096:128:128:1:5:5:1|
-|20|188.165.196.91:13655|Tony-1240645041|Pool|http://xdag.club|8192:8192:8192:1:0:0:2
+|5|136.243.55.153:16775|Kbs1|Explorer|http://explorer.xdag.io|
+|6|
+|7|
+|8|
+|9|
+|10|
+|11|
+|12|
+|13|
+|14|
+|15|
+|16|
+|17|
+|18|
+|19|
+|20|
 |21|
 |22|
 |23|
