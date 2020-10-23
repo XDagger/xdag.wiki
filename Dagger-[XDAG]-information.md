@@ -19,20 +19,25 @@ Algorithm | Double sha256 hash, ECDSA cryptography (OpenSSL)
 Max supply|2^32, 4 294 967 296
 Premine / ICO | No
 Block time | 64 seconds
-Block reward | 1024 XDAG
+Block reward | 128 XDAG
 Halving time | 4 years
-Circulating supply | ~137m*
+Circulating supply | ~1,087,787,136*
 Launch | January 5, 2018
 Community takeover | February 12, 2018
 
-_*By the date 2018/4/15._
+_*By the date 2020/10/23._
 
 ## Links
 
-Official Dagger Website: http://xdag.io<br>
-Official Dagger Discord: https://discord.gg/zYtg8ct<br>
-Official Dagger BitcoinTalk: https://bitcointalk.org/index.php?topic=2552368.0<br>
-Official Dagger Github: https://github.com/XDagger/xdag
+Official XDAG Website: http://xdag.io<br>
+Official XDAG Discord: https://discord.gg/zYtg8ct<br>
+Official XDAG BitcoinTalk: https://bitcointalk.org/index.php?topic=2552368.0<br>
+Official XDAG Github: https://github.com/XDagger/xdag
+Official XDAG Telegram: https://t.me/dagger_cryptocurrency
+Official XDAG Reddit : https://www.reddit.com/r/xdag/
+Official XDAG QQ group : http://qm.qq.com/cgi-bin/qm/qr?k=6chDn2xPq0JrVY_TwkkyFp9TZ5XfkuyO
+Official XDAG Facebook : https://www.facebook.com/XDAG.Dagger.Community/
+
 
 ## Principles
 * Directed acyclic graph (DAG), not blockchain.
@@ -50,6 +55,8 @@ Official Dagger Github: https://github.com/XDagger/xdag
 * Exchange listing
 * Privacy features, including ring signatures
 * Smart contracts
+* DeFi
+
 
 ## For miners
 
