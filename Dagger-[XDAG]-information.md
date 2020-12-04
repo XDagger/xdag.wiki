@@ -16,7 +16,7 @@ Title | Detail
 Name | Dagger
 Unit | XDAG
 Algorithm | Double sha256 hash, ECDSA cryptography (OpenSSL)
-Max supply|2^32, 4 294 967 296
+Max supply|1,412,000,000.00000
 Premine / ICO | No
 Block time | 64 seconds
 Block reward | 128 XDAG
