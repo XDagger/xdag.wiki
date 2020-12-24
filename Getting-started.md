@@ -49,6 +49,21 @@
         $ cmake .. -DBUILD_TAG=mac
         $ make
 
+
+* With the error of missing "libsecp256k1"
+
+Install libsecp256k1 with following commands
+
+```
+libsecp256k1 is built using autotools:
+
+    $ ./autogen.sh
+    $ ./configure
+    $ make
+    $ ./tests
+    $ sudo make install  # optional
+```
+
 ### Building from source for Linux
 
 * Install dependencies
