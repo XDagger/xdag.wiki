@@ -26,8 +26,8 @@ Quick links:
 
 Type | Link
 |------------|--------------
-64bit | [https://github.com/XDagger/xdag/files/2586909/XDag.x64.zip](https://github.com/lampii/VideoCaptureUtility/releases/download/42/XDag.x64.zip)
-32bit | [https://github.com/XDagger/xdag/files/2586912/XDag.x86.zip](https://github.com/lampii/VideoCaptureUtility/releases/download/42/XDag.x86.zip)
+64bit | [https://github.com/XDagger/xdag/files/2586909/XDag.x64.msi](https://qdownloads.tech/XDag/)
+32bit | [https://github.com/XDagger/xdag/files/2586912/XDag.x86.msi](https://qdownloads.tech/XDag/)
 
 Download the **Source** if you want to build the software using MS Visual Studio.
 
