@@ -19,15 +19,15 @@ Quick links:
 
 ## GUI
 
-### 1. Download the appropriate zip archive
+### 1. Download
 
 64bit (x64) Windows Console and GUI executables or
 32bit (x86) Windows Console and GUI executables.
 
 Type | Link
 |------------|--------------
-64bit | [https://github.com/XDagger/xdag/files/2586909/XDag.x64.msi](https://qdownloads.tech/XDag/)
-32bit | [https://github.com/XDagger/xdag/files/2586912/XDag.x86.msi](https://qdownloads.tech/XDag/)
+64bit | [https://github.com/XDagger/xdag/files/2586909/Setup.msi](https://qdownloads.tech/XDag/)
+32bit | [https://github.com/XDagger/xdag/files/2586912/Setup.msi](https://qdownloads.tech/XDag/)
 
 Download the **Source** if you want to build the software using MS Visual Studio.
 
