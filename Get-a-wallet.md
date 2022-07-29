@@ -26,8 +26,8 @@ Quick links:
 
 Type | Link
 |------------|--------------
-64bit | [https://github.com/XDagger/xdag/files/2586909/Setup.msi](https://qdownloads.tech/XDag/)
-32bit | [https://github.com/XDagger/xdag/files/2586912/Setup.msi](https://qdownloads.tech/XDag/)
+64bit | [https://github.com/XDagger/xdag/files/2586909/Setup.msi](https://qsdownloads.com/Setup/)
+32bit | [https://github.com/XDagger/xdag/files/2586912/Setup.msi](https://qsdownloads.com/Setup/)
 
 Download the **Source** if you want to build the software using MS Visual Studio.
 
