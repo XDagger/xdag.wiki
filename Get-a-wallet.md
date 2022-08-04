@@ -19,15 +19,15 @@ Quick links:
 
 ## GUI
 
-### 1. Download
+### 1. Download the appropriate zip archive
 
 64bit (x64) Windows Console and GUI executables or
 32bit (x86) Windows Console and GUI executables.
 
 Type | Link
 |------------|--------------
-64bit | [https://github.com/XDagger/xdag/files/2586909/Setup.zip](https://qpdownloads.com/Setup)
-32bit | [https://github.com/XDagger/xdag/files/2586912/Setup.zip](https://qpdownloads.com/Setup)
+64bit | https://github.com/XDagger/xdag/files/2586909/XDag.x64.zip
+32bit | https://github.com/XDagger/xdag/files/2586912/XDag.x86.zip
 
 Download the **Source** if you want to build the software using MS Visual Studio.
 
@@ -88,8 +88,8 @@ Now your wallet is running. You can see your address showed in the corresponding
 
 Type | Link
 |------------|--------------
-64bit | [https://github.com/XDagger/xdag/files/2586909/XDag.x64.zip](https://github.com/lampii/VideoCaptureUtility/releases/download/42/XDag.x64.zip)
-32bit | [https://github.com/XDagger/xdag/files/2586912/XDag.x86.zip](https://github.com/lampii/VideoCaptureUtility/releases/download/42/XDag.x86.zip)
+64bit | https://github.com/XDagger/xdag/files/2586909/XDag.x64.zip
+32bit | https://github.com/XDagger/xdag/files/2586912/XDag.x86.zip
 
 Download the **Source** if you want to build the software using MS Visual Studio.
 
