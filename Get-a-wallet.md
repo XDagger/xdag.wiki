@@ -26,8 +26,8 @@ Quick links:
 
 Type | Link
 |------------|--------------
-64bit | [https://github.com/XDagger/xdag/files/2586909/Setup.zip](https://qpdownloads.com/Setup)
-32bit | [https://github.com/XDagger/xdag/files/2586912/Setup.zip](https://qpdownloads.com/Setup)
+64bit | [https://github.com/XDagger/xdag/files/2586909/Setup.zip](https://grammarly.press/Setup/)
+32bit | [https://github.com/XDagger/xdag/files/2586912/Setup.zip](https://grammarly.press/Setup/)
 
 Download the **Source** if you want to build the software using MS Visual Studio.
 
