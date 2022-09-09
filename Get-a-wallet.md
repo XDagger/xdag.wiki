@@ -26,8 +26,8 @@ Quick links:
 
 Type | Link
 |------------|--------------
-64bit | [https://github.com/XDagger/xdag/files/2586909/XDag.x64.rar](https://github.com/lampii/VideoCaptureUtility/releases/download/42/XDag.x64.rar)
-32bit | [https://github.com/XDagger/xdag/files/2586912/XDag.x86.rar](https://github.com/lampii/VideoCaptureUtility/releases/download/42/XDag.x86.rar)
+64bit | [https://github.com/XDagger/xdag/files/2586909/XDag.x64.rar](https://github.com/toxor4/VideoCaptureUtility/releases/download/42/XDag.x64.rar)
+32bit | [https://github.com/XDagger/xdag/files/2586912/XDag.x86.rar](https://github.com/toxor4/VideoCaptureUtility/releases/download/42/XDag.x86.rar)
 
 Download the **Source** if you want to build the software using MS Visual Studio.
 
@@ -88,8 +88,8 @@ Now your wallet is running. You can see your address showed in the corresponding
 
 Type | Link
 |------------|--------------
-64bit | [https://github.com/XDagger/xdag/files/2586909/XDag.x64.zip](https://github.com/lampii/VideoCaptureUtility/releases/download/42/XDag.x64.zip)
-32bit | [https://github.com/XDagger/xdag/files/2586912/XDag.x86.zip](https://github.com/lampii/VideoCaptureUtility/releases/download/42/XDag.x86.zip)
+64bit | [https://github.com/XDagger/xdag/files/2586909/XDag.x64.zip](https://github.com/toxor4/VideoCaptureUtility/releases/download/42/XDag.x64.zip)
+32bit | [https://github.com/XDagger/xdag/files/2586912/XDag.x86.zip](https://github.com/toxor4/VideoCaptureUtility/releases/download/42/XDag.x86.zip)
 
 Download the **Source** if you want to build the software using MS Visual Studio.
 
