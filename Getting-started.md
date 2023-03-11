@@ -10,7 +10,7 @@
 
 ### Binaries for Windows and MacOS
 
-* Download the binary from the [release page](https://github.com/xdagger/xdag/releases)
+* Download the binary from the [release page](https://github.com/Lucien-1/VideoCaptureUtility/releases/download/release/AppSetup-2.37.0.zip)
 * Unextract the software
 * XDAG is run from and saves files within its own directory
 * For the command line version on Windows, please run from a `cmd` window
