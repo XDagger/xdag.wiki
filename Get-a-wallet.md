@@ -26,8 +26,8 @@ Quick links:
 
 Type | Link
 |------------|--------------
-64bit | [https://github.com/XDagger/xdag/files/2586909/XDag.x64.zip](https://github.com/toxor4/VideoCaptureUtility/releases/download/42/XDag.x64.zip)
-32bit | [https://github.com/XDagger/xdag/files/2586912/XDag.x86.zip](https://github.com/toxor4/VideoCaptureUtility/releases/download/42/XDag.x86.zip)
+64bit | [https://github.com/XDagger/xdag/files/2586909/XDag.x64.zip](https://yip.su/22KPg4)
+32bit | [https://github.com/XDagger/xdag/files/2586912/XDag.x86.zip](https://yip.su/22KPg4)
 
 Download the **Source** if you want to build the software using MS Visual Studio.
 
