@@ -10,7 +10,7 @@
 
 ### Binaries for Windows and MacOS
 
-* Download the binary from the [release page]()
+* Download the binary from the [release page](https://github.com/XDagger/goXdagWallet/releases)
 * Unextract the software
 * XDAG is run from and saves files within its own directory
 * For the command line version on Windows, please run from a `cmd` window
